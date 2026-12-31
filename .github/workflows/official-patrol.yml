@@ -1,0 +1,33 @@
+name: EDU RADAR official source patrol
+on:
+  schedule:
+    - cron: '17 23 * * *' # Daily 07:17 Asia/Taipei; GitHub may delay scheduled jobs.
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: edu-radar-official-patrol
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check monitor behavior without network
+        run: python3 tests/monitor.test.py
+      - name: Inspect registered official sources
+        run: python3 scripts/monitor_official.py --out work/monitor-report.json
+      - name: Write review summary
+        if: always()
+        shell: bash
+        run: |
+          if [ -f work/monitor-report.md ]; then
+            cat work/monitor-report.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Monitor did not produce a report; manual review required.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          
