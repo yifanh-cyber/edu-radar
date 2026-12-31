@@ -1,0 +1,36 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const C = require('../src/core');
+const formal = {date:'2027-01-11', dateValid:'1', official:'1', status:'官方來源有日期', url:'https://example.edu.tw/notice', title:'資優鑑定｜初選報名截止'};
+test('Taiwan date changes at UTC 16:00, independent of host timezone', () => {
+  assert.equal(C.taipeiDate(new Date('2026-12-31T15:59:59Z')), '2026-12-31');
+  assert.equal(C.taipeiDate(new Date('2026-12-31T16:00:00Z')), '2027-01-01');
+});
+test('reject impossible and non-exact dates, accept leap day', () => {
+  for (const d of ['2027-02-29','2027-13-01','2027-01','2027/01/11','']) assert.equal(C.validDate(d),false);
+  assert.equal(C.validDate('2028-02-29'),true);
+});
+test('countdowns never elevate unverified, undated or sourceless records', () => {
+  assert.equal(C.countdown(formal, '2026-12-31'),'還有 11 天');
+  assert.equal(C.countdown(formal, '2027-01-11'),'今日');
+  assert.equal(C.countdown(formal, '2027-01-12'),'開始日已過');
+  for (const patch of [{official:'0'}, {status:'日期待複核'}, {dateValid:'0'}, {url:''}, {url:'javascript:alert(1)'}, {date:'2027-02-30'}]) {
+    assert.equal(C.isFormal({...formal,...patch}),false);
+    assert.equal(C.countdown({...formal,...patch},'2026-12-31'),'');
+  }
+});
+test('report registration deadlines without confusing results and exams', () => {
+  assert.equal(C.isDeadline(formal),true);
+  assert.equal(C.isExam(formal),false);
+  assert.equal(C.isExam({...formal,title:'學測｜正式測驗'}),true);
+  assert.equal(C.isExam({...formal,title:'學測｜成績公布'}),false);
+  assert.equal(C.isDeadline({...formal,title:'科展｜資料繳交截止'}),false);
+});
+test('calendar handles year rollover, leap years and complete weeks', () => {
+  const dec = C.monthCells(2026,11);
+  assert.equal(dec.length % 7,0);
+  assert.equal(dec.filter(d=>d.inMonth).length,31);
+  assert.equal(dec.at(-1).date,'2027-01-02');
+  assert.equal(C.monthCells(2028,1).filter(d=>d.inMonth).length,29);
+  assert.equal(C.daysBetween('2027-01-01','2026-12-31'),1);
+});

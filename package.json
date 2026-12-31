@@ -1,0 +1,11 @@
+{
+  "name": "edu-radar",
+  "version": "1.7.5",
+  "private": true,
+  "description": "EDU RADAR 教育雷達 — continuation of the original v1.7.3 dataset",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "node --test tests/core.test.js && python3 tests/integrity.py",
+    "start": "python3 -m http.server 8175 --directory public --bind 127.0.0.1"
+  }
+}

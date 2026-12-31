@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102f37">
+  <meta name="description" content="EDU RADAR 教育雷達：710 筆教育情報、13 大分類，整合今日情報、互動月曆、時間軸與報名提醒。">
+  <title>EDU RADAR V1.7.5｜教育雷達</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<aside class="sidebar">
+  <a class="brand" href="#today"><span class="radar-mark" aria-hidden="true">◉</span><span>EDU RADAR<small>教育雷達</small></span></a>
+  <p class="nav-label">YOUR EDUCATION, ON RADAR</p>
+  <nav aria-label="主選單">
+    <a href="#today" data-view="today"><span aria-hidden="true">◈</span><span>TODAY 今日情報</span></a>
+    <a href="#calendar" data-view="calendar"><span aria-hidden="true">▦</span><span>互動月曆</span></a>
+    <a href="#timeline" data-view="timeline"><span aria-hidden="true">≋</span><span>情報時間軸</span></a>
+    <a href="#reminders" data-view="reminders"><span aria-hidden="true">◷</span><span>截止與倒數</span></a>
+    <a href="#library" data-view="library"><span aria-hidden="true">▤</span><span>全部情報</span></a>
+  </nav>
+  <div class="sidebar-bottom"><span class="live-dot"></span> 公開測試版 <b>V1.7.5</b><p>讓重要的機會，<br>在對的時間被看見。</p><small>22 縣市追蹤 · 13 大分類</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span>教育情報工作台 <span class="muted">／</span> <b id="breadcrumb">今日情報</b></span><span id="clock-date"></span></header>
+  <main id="main">
+    <section class="page-heading"><div><p class="eyebrow" id="page-kicker">STAY INFORMED. STAY AHEAD.</p><h1 id="page-title">今天，掌握下一步。</h1><p id="page-description">升學、競賽與檢定的重要時刻，在這裡一起追蹤。</p></div><span class="edition">116 學年度<br><b>教育情報整合</b></span></section>
+    <div class="notice"><span aria-hidden="true">ⓘ</span><p>官方標記沿用 V1.7.3，並非本次重新查證。<strong>未確認日期不列入正式倒數。</strong>所有日期以臺灣時間顯示，實際截止時刻以原始簡章為準。</p><button id="show-notes" type="button">資料說明 ↗</button></div>
+    <section class="filter-panel" aria-label="情報篩選">
+      <div class="filter-header"><h2>找到你的情報</h2><button id="reset-filters" class="text-button" type="button">清除篩選</button></div>
+      <div id="filters">/* CONTROLS */</div>
+      <div class="filter-footer"><span id="resultcount" role="status"></span><span>篩選套用至所有檢視</span></div>
+    </section>
+    <section id="view-today" class="view" aria-label="今日情報中心">
+      <div class="section-heading"><div><p class="eyebrow">TODAY AT A GLANCE</p><h2 id="today-label">今日情報中心</h2></div><span class="muted">依目前篩選統計</span></div>
+      <div class="stats" id="stats"></div>
+      <div class="dashboard-columns"><section class="panel"><div class="section-heading"><h2>今天的關鍵時刻</h2><span class="pill">TODAY</span></div><div id="today-events"></div></section><section class="panel deadline-panel"><div class="section-heading"><h2>即將截止</h2><a href="#reminders">查看全部 ↗</a></div><p class="muted">未來 7 天 · 僅沿用官方標記且有來源的報名截止</p><div id="soon-deadlines"></div></section></div>
+      <section class="panel"><div class="section-heading"><div><p class="eyebrow">THE NEXT MILESTONE</p><h2>重要考試倒數</h2></div><a href="#reminders">完整倒數 ↗</a></div><p class="muted">先呈現升學考試，再依日期呈現其他考試；待複核日期僅供追蹤。</p><div id="exam-preview" class="exam-grid"></div></section>
+    </section>
+    <section id="view-calendar" class="view" hidden aria-label="互動月曆">
+      <div class="calendar-layout"><section class="panel calendar-panel"><div class="calendar-toolbar"><h2 id="month-title"></h2><div><button id="prev-month" type="button" aria-label="上個月">←</button><button id="current-month" type="button">本月</button><button id="next-month" type="button" aria-label="下個月">→</button></div></div><p class="muted">顯示事件開始日；數字為當日筆數。點選日期查看完整情報。</p><div class="calendar-weekdays" aria-hidden="true"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div><div id="calendar-grid" class="calendar-grid" role="group" aria-label="月曆日期"></div><div class="calendar-legend"><span><i class="dot"></i>沿用官方標記</span><span><i class="dot pending"></i>日期待複核</span></div></section><section class="panel day-panel"><p class="eyebrow">SELECTED DAY</p><h2 id="selected-date"></h2><div id="day-events" aria-live="polite"></div></section></div>
+    </section>
+    <section id="view-timeline" class="view panel" hidden aria-label="情報時間軸"><div class="section-heading"><h2>情報時間軸</h2><label class="inline-label">排序 <select id="timeline-order"><option value="asc">由近至遠</option><option value="desc">由遠至近</option></select></label></div><p class="muted">按事件開始日排列，無確切日期的情報另列於末端。範圍可使用上方「時間」篩選。</p><div id="timeline-events"></div><button id="more-timeline" class="load-more" type="button">載入更多日期</button></section>
+    <section id="view-reminders" class="view" hidden aria-label="截止與倒數"><div class="panel"><div class="section-heading"><h2>報名截止提醒</h2><label class="inline-label">提醒範圍 <select id="deadline-window"><option value="7">未來 7 天</option><option value="30" selected>未來 30 天</option><option value="90">未來 90 天</option><option value="9999">所有未來日期</option></select></label></div><p class="muted">僅列有明確日期、來源連結並沿用官方標記的報名截止；當日仍須以簡章時刻判斷是否截止。</p><div id="deadline-events" class="cards-grid"></div></div><div class="panel"><h2>重要考試倒數</h2><div id="exam-events" class="exam-grid"></div><details class="pending-details"><summary>待複核的重要升學考試（不提供倒數）</summary><div id="pending-exams"></div></details></div><div class="panel"><h2>我的追蹤</h2><p class="muted">儲存在這個瀏覽器。此版本提供站內提醒，不會在背景推送通知；清除瀏覽器資料將移除追蹤。</p><div id="saved-events" class="cards-grid"></div><p id="storage-message" role="status"></p></div></section>
+    <section id="view-library" class="view" hidden aria-label="全部情報"><div class="section-heading"><div><p class="eyebrow">THE COMPLETE RADAR</p><h2>全部情報 <span class="muted">／710</span></h2></div><span class="muted">完整保留 V1.7.3 原始紀錄</span></div><section id="rows">/* ROWS */</section><p id="empty" hidden>目前篩選無資料，不代表沒有活動。</p></section>
+    <details id="data-notes" class="panel data-notes"><summary>資料來源、可信度與歷次查核說明</summary><p>原始基準：EDU_RADAR_V1.7.3.html，共 710 筆、13 大分類。V1.7.4 整合功能；V1.7.5 處理瀏覽器驗收。本次未逐筆重查官方公告。</p><div>/* NOTES */</div><p>「全國」為分類，不表示各縣市均設考場。開始日已過不代表整段活動結束，無確切日期的追蹤紀錄也不代表已確認開辦。</p></details>
+    <footer><a href="#today">EDU RADAR <b>教育雷達</b></a><span>V1.7.5 · 710 筆原始資料 · Asia/Taipei</span></footer>
+    <noscript><style>.view[hidden]{display:block!important}.view:not(#view-library),.filter-panel{display:none!important}</style>JavaScript 未啟用，以下仍保留完整原始情報清單。</noscript>
+  </main>
+</div>
+<div id="toast" role="status" hidden></div>
+<script>/* CORE */</script>
+<script>/* APP */</script>
+</body></html>

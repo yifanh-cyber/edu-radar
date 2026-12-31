@@ -1,0 +1,50 @@
+# EDU RADAR 教育雷達
+
+延續使用者提供的 **EDU_RADAR_V1.7.3.html**，完整保留 **710 筆紀錄、13 大情報分類**。V1.7.4 整合情報工作台，V1.7.5 為本次瀏覽器驗收與公開測試版本。
+
+- Repository：[yifanh-cyber/edu-radar](https://github.com/yifanh-cyber/edu-radar)
+- 預定測試站：[EDU RADAR](https://yifanh-cyber.github.io/edu-radar/)（是否已上線請見 `_ref/ACCEPTANCE.md`）
+- 原始備份：`_ref/baseline/EDU_RADAR_V1.7.3.html`
+- 單檔離線版：`EDU_RADAR_V1.7.5.html`，可直接用瀏覽器開啟。
+
+## 功能
+
+- TODAY：今日事件、7 天內報名截止、日期事件與無日期紀錄統計。
+- 互動月曆：跨年月切換、當日事件清單、官方／待複核色點、方向鍵選日。
+- 時間軸：依開始日排序、分批載入、無日期紀錄完整保留。
+- 截止與倒數：7／30／90 天及全部未來報名截止、考試倒數、待複核升學考試另列。
+- 全站共用篩選：名稱、13 分類、縣市、官方標記、可信度、來源及時間。
+- 我的追蹤：使用 localStorage，僅在這個瀏覽器提供站內追蹤，不含背景推播。
+- 手機底部導覽、電腦側欄；無外部字型、執行時套件或第三方追蹤碼。
+
+## 本機開發
+
+需要 Python 3 與 Node.js（建議 22 以上），不必安裝 npm 套件。
+
+```sh
+npm run build
+npm test
+npm start
+```
+
+開啟 `http://127.0.0.1:8175`。修改 `src/` 後重新 build，並重新整理頁面。
+
+`scripts/build.py` 直接提取原版全部 article，保留每一筆原始 HTML，組裝共用樣式與互動程式。輸出 `public/index.html`（Netlify）、`docs/index.html`（GitHub Pages）與單檔版，三者相同。
+
+## 資料與倒數原則
+
+官方標記沿用 V1.7.3，**不表示本版已重新逐筆驗證公告**。正式倒數須同時具備：官方旗標、`官方來源有日期` 狀態、有效完整日期及 http(s) 來源連結。未確認日期不提供倒數，不依歷年慣例推算日期。
+
+以 `Asia/Taipei` 計算日曆日差；截止當日不表示仍可報名，精確時間一律依原始簡章。月曆與時間軸顯示開始日，不推算未結構化的結束日。無日期追蹤入口不代表已確認開辦。
+
+## 部署
+
+GitHub Pages：Repository → Settings → Pages → Deploy from a branch → `main` → `/docs` → Save。只發布 `docs/`，開發與交接文件放 `_ref/`。
+
+Netlify 備用：使用 `netlify.toml`，Publish directory 為 `public`。新增帳號授權、付費方案或額外服務前，先取得使用者同意。
+
+## 協作與交接
+
+請先讀 `AGENTS.md`、`_ref/HANDOFF_CLAUDE_CODE.md`、`_ref/DATA_STRUCTURE.md` 與 `_ref/ACCEPTANCE.md`。不可刪除或改寫原始備份；資料變更必須具備來源與可追溯紀錄。
+
+V2.0 官方巡檢在 V1.7.5 上線驗收完成後接續，範圍與安全界線詳見 `_ref/V2_PLAN.md`。
