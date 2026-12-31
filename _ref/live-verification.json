@@ -1,9 +1,10 @@
 {
   "url": "https://yifanh-cyber.github.io/edu-radar/",
   "http_status": 200,
-  "checked_at_utc": "2026-12-31T01:54:11.424903+00:00",
-  "bytes": 431982,
-  "sha256": "27b961294212cba2e1354494af34e4aafd35057f12ba68acbbb61c78a12db50f",
+  "checked_at_utc": "2026-12-31T02:40:03.118168+00:00",
+  "bytes": 633702,
+  "sha256": "de46a59d9a068ecb92ec20f63631b03447f5127a02af303fb374f72338999302",
   "matches_local_build": true,
-  "original_records_byte_identical": 710
+  "original_record_identities_retained": 710,
+  "officially_verified_records": 34
 }

@@ -1,0 +1,44 @@
+{
+  "performed_at_taipei": "2026-12-31T10:39:49+08:00",
+  "commit": "4fb49a4fc83c7a909538f32b7252b7bb55989054",
+  "url": "https://yifanh-cyber.github.io/edu-radar/",
+  "desktop": {
+    "engine": "Chrome",
+    "innerWidth": 1469,
+    "documentWidth": 1454,
+    "consoleErrors": 0
+  },
+  "mobileSizes": [
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "clientWidth": 360,
+      "scrollWidth": 360
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375
+    }
+  ],
+  "physicalMobileHardware": false,
+  "checks": {
+    "title": "EDU RADAR｜教育雷達",
+    "visibleReleaseNumber": false,
+    "records": 710,
+    "selects": 0,
+    "clockAdvanced": true,
+    "annualInspirationLabel": true,
+    "sourceDisclosureOpened": true,
+    "january1HolidayPrinted": true,
+    "january22BothAMC8AndGSATPrinted": true,
+    "englishCategoryRecords": 286,
+    "sevenDayDeadlines": 2,
+    "mobileConsoleErrors": 0
+  }
+}
