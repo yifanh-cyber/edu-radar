@@ -1,0 +1,3638 @@
+{
+  "version": "1.7.6",
+  "verified_records": 34,
+  "audit": [
+    {
+      "record_id": "radar-0001",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0002",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0003",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0004",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0005",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0006",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0007",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0008",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0009",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0010",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0011",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0012",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0013",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0014",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0015",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0016",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0017",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0018",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0019",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0020",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0021",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0022",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://blog.ehanlin.com.tw/115-private-junior-high-school-admission"
+      ]
+    },
+    {
+      "record_id": "radar-0023",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0024",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0025",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0026",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0027",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0028",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0029",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://blog.ehanlin.com.tw/115-private-junior-high-school-admission"
+      ]
+    },
+    {
+      "record_id": "radar-0030",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://blog.ehanlin.com.tw/115-private-junior-high-school-admission"
+      ]
+    },
+    {
+      "record_id": "radar-0031",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0032",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0033",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0034",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0035",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://blog.ehanlin.com.tw/115-private-junior-high-school-admission"
+      ]
+    },
+    {
+      "record_id": "radar-0036",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0037",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0038",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0039",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0040",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0041",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0042",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0043",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0044",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0045",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0046",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0047",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0048",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0049",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0050",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0051",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0052",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0053",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0054",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0055",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0056",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0057",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0058",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0059",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0060",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0061",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0062",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0063",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0064",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0065",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0066",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0067",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0068",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0069",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0070",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0071",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0072",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0073",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0074",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0075",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0076",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0077",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0078",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0079",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0080",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0081",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0082",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0083",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0084",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0085",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0086",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0087",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0088",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0089",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0090",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0091",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0092",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0093",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0094",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0095",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0096",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0097",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0098",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0099",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0100",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0101",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0102",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0103",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0104",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0105",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0106",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0107",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0108",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0109",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0110",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0111",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0112",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0113",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0114",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0115",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0116",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0117",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0118",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0119",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0120",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0121",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0122",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0123",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0124",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0125",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0126",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0127",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0128",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0129",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0130",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0131",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0132",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0133",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0134",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0135",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0136",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0137",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0138",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0139",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0140",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0141",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0142",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0143",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0144",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0145",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0146",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0147",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0148",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0149",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0150",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0151",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0152",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0153",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0154",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0155",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0156",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0157",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0158",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0159",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0160",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0161",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0162",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0163",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0164",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0165",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0166",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0167",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0168",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0169",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0170",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0171",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0172",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0173",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0174",
+      "verified_source": "cacStar116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0175",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0176",
+      "verified_source": "cacStar116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0177",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0178",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0179",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0180",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0181",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0182",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0183",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0184",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://sunway-multi-education-tw.huangdechin.chatgpt.site/guides/chiayi-junior-high-admission-116"
+      ]
+    },
+    {
+      "record_id": "radar-0185",
+      "verified_source": "cacStar116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0186",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0187",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0188",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0189",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0190",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0191",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0192",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0193",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0194",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0195",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0196",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0197",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0198",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0199",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0200",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0201",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0202",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0203",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0204",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0205",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0206",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0207",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0208",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0209",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0210",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0211",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0212",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0213",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0214",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0215",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0216",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0217",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0218",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0219",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0220",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0221",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0222",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0223",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0224",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0225",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0226",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0227",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0228",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0229",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0230",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0231",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0232",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0233",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0234",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0235",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0236",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0237",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0238",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0239",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0240",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0241",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0242",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0243",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0244",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0245",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0246",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0247",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0248",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0249",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0250",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0251",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0252",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0253",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0254",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0255",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0256",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0257",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0258",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0259",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0260",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0261",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0262",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0263",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0264",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0265",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0266",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0267",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0268",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0269",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0270",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0271",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0272",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0273",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0274",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0275",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0276",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0277",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0278",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0279",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0280",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0281",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0282",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0283",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0284",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0285",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0286",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0287",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0288",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0289",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0290",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0291",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0292",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0293",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0294",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0295",
+      "verified_source": "cacStar116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0296",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0297",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0298",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0299",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0300",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0301",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0302",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0303",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0304",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0305",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0306",
+      "verified_source": "cacApply116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0307",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0308",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0309",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0310",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0311",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0312",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0313",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0314",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0315",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0316",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0317",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0318",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0319",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0320",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0321",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0322",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0323",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0324",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0325",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0326",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0327",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0328",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0329",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0330",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0331",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0332",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0333",
+      "verified_source": "cap116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0334",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0335",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0336",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0337",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0338",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0339",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0340",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0341",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0342",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0343",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0344",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0345",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0346",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0347",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0348",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0349",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0350",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0351",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0352",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0353",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0354",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0355",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0356",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0357",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0358",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0359",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0360",
+      "verified_source": "ceec116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0361",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0362",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0363",
+      "verified_source": "uac116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0364",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0365",
+      "verified_source": "uac116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0366",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0367",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0368",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0369",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0370",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0371",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0372",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0373",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0374",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0375",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0376",
+      "verified_source": "uac116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0377",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0378",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0379",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0380",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0381",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0382",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0383",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0384",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0385",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0386",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0387",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0388",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0389",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0390",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0391",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0392",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0393",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0394",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0395",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0396",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0397",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0398",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0399",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0400",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0401",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0402",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0403",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0404",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0405",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0406",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0407",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0408",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0409",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0410",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0411",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0412",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0413",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0414",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0415",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0416",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0417",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0418",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0419",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0420",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0421",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0422",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0423",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0424",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0425",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0426",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0427",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0428",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0429",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0430",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0431",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0432",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0433",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0434",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0435",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0436",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0437",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0438",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0439",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0440",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0441",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0442",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0443",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0444",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0445",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0446",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0447",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0448",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0449",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0450",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0451",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0452",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0453",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0454",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0455",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0456",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0457",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0458",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0459",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0460",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0461",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0462",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0463",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0464",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0465",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0466",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0467",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0468",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0469",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0470",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0471",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0472",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0473",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0474",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0475",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0476",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0477",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0478",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0479",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0480",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0481",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0482",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0483",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0484",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0485",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0486",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0487",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0488",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0489",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0490",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0491",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0492",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0493",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0494",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0495",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0496",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0497",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0498",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0499",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0500",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0501",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0502",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0503",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0504",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0505",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0506",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0507",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0508",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0509",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0510",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0511",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0512",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0513",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0514",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0515",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0516",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0517",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0518",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0519",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0520",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/admissions/taichung"
+      ]
+    },
+    {
+      "record_id": "radar-0521",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0522",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0523",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0524",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0525",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0526",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0527",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
+      ]
+    },
+    {
+      "record_id": "radar-0528",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0529",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0530",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0531",
+      "verified_source": null,
+      "suppressed_urls": [
+        "https://study365.com.tw/article/kaohsiung-private-junior-high-116-activities"
+      ]
+    },
+    {
+      "record_id": "radar-0532",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0533",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0534",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0535",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0536",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0537",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0538",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0539",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0540",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0541",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0542",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0543",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0544",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0545",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0546",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0547",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0548",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0549",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0550",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0551",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0552",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0553",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0554",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0555",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0556",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0557",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0558",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0559",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0560",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0561",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0562",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0563",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0564",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0565",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0566",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0567",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0568",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0569",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0570",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0571",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0572",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0573",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0574",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0575",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0576",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0577",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0578",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0579",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0580",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0581",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0582",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0583",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0584",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0585",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0586",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0587",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0588",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0589",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0590",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0591",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0592",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0593",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0594",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0595",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0596",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0597",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0598",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0599",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0600",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0601",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0602",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0603",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0604",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0605",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0606",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0607",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0608",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0609",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0610",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0611",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0612",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0613",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0614",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0615",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0616",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0617",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0618",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0619",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0620",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0621",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0622",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0623",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0624",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0625",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0626",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0627",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0628",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0629",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0630",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0631",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0632",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0633",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0634",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0635",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0636",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0637",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0638",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0639",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0640",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0641",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0642",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0643",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0644",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0645",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0646",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0647",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0648",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0649",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0650",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0651",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0652",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0653",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0654",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0655",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0656",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0657",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0658",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0659",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0660",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0661",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0662",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0663",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0664",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0665",
+      "verified_source": "tcte116",
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0666",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0667",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0668",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0669",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0670",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0671",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0672",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0673",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0674",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0675",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0676",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0677",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0678",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0679",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0680",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0681",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0682",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0683",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0684",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0685",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0686",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0687",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0688",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0689",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0690",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0691",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0692",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0693",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0694",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0695",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0696",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0697",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0698",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0699",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0700",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0701",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0702",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0703",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0704",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0705",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0706",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0707",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0708",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0709",
+      "verified_source": null,
+      "suppressed_urls": []
+    },
+    {
+      "record_id": "radar-0710",
+      "verified_source": null,
+      "suppressed_urls": []
+    }
+  ]
+}

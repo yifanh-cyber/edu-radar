@@ -1,6 +1,6 @@
 {
   "name": "edu-radar",
-  "version": "1.7.5",
+  "version": "1.7.6",
   "private": true,
   "description": "EDU RADAR 教育雷達 — continuation of the original v1.7.3 dataset",
   "scripts": {

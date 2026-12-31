@@ -11,6 +11,7 @@ test('reject impossible and non-exact dates, accept leap day', () => {
   assert.equal(C.validDate('2028-02-29'),true);
 });
 test('countdowns never elevate unverified, undated or sourceless records', () => {
+  assert.equal(C.isFormal({...formal,status:'官方已查證'}),true);
   assert.equal(C.countdown(formal, '2026-12-31'),'還有 11 天');
   assert.equal(C.countdown(formal, '2027-01-11'),'今日');
   assert.equal(C.countdown(formal, '2027-01-12'),'開始日已過');

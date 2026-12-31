@@ -1,7 +1,12 @@
 {
+  "version": "1.7.6",
   "original_sha256": "dad6562aa13a4f659f106fbc1d6756c9933eb62d4d9f24addc815a3ef5c30fa9",
+  "original_backup_unchanged": true,
   "records": 710,
-  "byte_identical_records": true,
+  "original_record_identity_and_categories_preserved": true,
+  "officially_verified_records": 34,
+  "commercial_aggregation_links_in_public_site": 0,
+  "select_controls": 0,
   "categories": {
     "數學競賽": 19,
     "自然科學競賽": 39,
@@ -17,10 +22,17 @@
     "國中升高中": 12,
     "國際升學": 1
   },
-  "statuses": {
+  "original_statuses": {
     "官方來源有日期": 440,
     "日期待複核": 64,
     "待查核": 204,
+    "官方來源無確切日期": 2
+  },
+  "public_statuses": {
+    "官方來源有日期": 439,
+    "日期待複核": 32,
+    "官方已查證": 34,
+    "待查核": 203,
     "官方來源無確切日期": 2
   }
 }

@@ -1,0 +1,24 @@
+{
+  "policy": "Official government, education and examination/admission organizers only. Commercial aggregation sites are not linked. The sole permitted commercial exception is 逗點教室; no URL is added until its official domain is confirmed.",
+  "allowGovernmentEducationSuffixes": [".gov.tw", ".edu.tw"],
+  "institutionHosts": {
+    "www.tmo.com.tw": "WMI 臺灣賽務公告入口",
+    "www.99cef.org.tw": "九九文教基金會考試公告",
+    "events.vex.com": "VEX 官方賽事平台",
+    "www.toeic.com.tw": "TOEIC 臺灣測驗服務入口",
+    "www.toefl.com.tw": "TOEFL 臺灣測驗服務入口",
+    "www.topik.com.tw": "TOPIK 臺灣韓語測驗服務入口",
+    "www.alliancefrancaise.org.tw": "台灣法國文化協會檢定入口",
+    "www.goethe.de": "歌德學院檢定入口",
+    "dele.com.tw": "DELE 臺灣考試機構入口",
+    "www.athletics.org.tw": "中華民國田徑協會賽事公告",
+    "www.jlpt.tw": "日本語能力試驗臺灣官方入口",
+    "www.cambridgeenglish.org": "Cambridge English 考試機構",
+    "www.ets.org": "ETS 考試機構",
+    "ielts.org": "IELTS 官方考試入口",
+    "www.gept.org.tw": "全民英檢考試入口",
+    "www.putai.org": "普台學校官方公告"
+  },
+  "commercialExceptions": [],
+  "blockedAggregationHosts": ["study365.com.tw", "blog.ehanlin.com.tw", "juging.com.tw", "www.royalblue-education.com", "www.tkbgo.com.tw", "sunway-multi-education-tw.huangdechin.chatgpt.site"]
+}

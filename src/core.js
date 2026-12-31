@@ -16,7 +16,7 @@
     try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (_) { return ''; }
   }
   function isFormal(event) {
-    return event.official === '1' && event.dateValid === '1' && event.status === '官方來源有日期' && validDate(event.date) && !!safeURL(event.url);
+    return event.official === '1' && event.dateValid === '1' && ['官方來源有日期', '官方已查證'].includes(event.status) && validDate(event.date) && !!safeURL(event.url);
   }
   function isDeadline(event) {
     return /報名.*截止|截止.*報名/.test(event.title);
