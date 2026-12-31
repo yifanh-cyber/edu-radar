@@ -26,7 +26,6 @@ for key, value in {
     'CORE': (ROOT / 'src/core.js').read_text(),
     'APP': (ROOT / 'src/app.js').read_text(),
     'CONTROLS': controls,
-    'NOTES': (ROOT / 'src/legacy-notes.html').read_text(),
     'ROWS': rows,
     'DAILY_DATA': json.dumps(public_daily,ensure_ascii=False).replace('</','<\\/'),
 }.items():

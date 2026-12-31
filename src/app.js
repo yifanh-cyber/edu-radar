@@ -269,7 +269,6 @@
   $('reset-filters').addEventListener('click', () => {
     $('q').value=''; Object.keys(filterState).forEach(k=>filterState[k]='全部');syncTiles();update();
   });
-  $('show-notes').addEventListener('click', () => { $('data-notes').open = true; $('data-notes').scrollIntoView({block: 'start'}); });
   function shiftMonth(delta) {
     const d = new Date(Date.UTC(year, month + delta, 1)); year = d.getUTCFullYear(); month = d.getUTCMonth();
     selectedDate = d.toISOString().slice(0, 10); renderCalendar();
