@@ -3,7 +3,7 @@
 延續使用者提供的 **EDU_RADAR_V1.7.3.html**，完整保留 **710 筆紀錄、13 大情報分類**。V1.7.4 整合情報工作台，V1.7.5 為本次瀏覽器驗收與公開測試版本。
 
 - Repository：[yifanh-cyber/edu-radar](https://github.com/yifanh-cyber/edu-radar)
-- 預定測試站：[EDU RADAR](https://yifanh-cyber.github.io/edu-radar/)（是否已上線請見 `_ref/ACCEPTANCE.md`）
+- 公開測試站：[EDU RADAR V1.7.5](https://yifanh-cyber.github.io/edu-radar/)（已完成部署後瀏覽器驗收，詳見 `_ref/ACCEPTANCE.md`）
 - 原始備份：`_ref/baseline/EDU_RADAR_V1.7.3.html`
 - 單檔離線版：`EDU_RADAR_V1.7.5.html`，可直接用瀏覽器開啟。
 

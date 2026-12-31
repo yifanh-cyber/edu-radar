@@ -1,0 +1,45 @@
+{
+  "performed_at_utc": "2026-12-31T01:54:11.424903+00:00",
+  "url": "https://yifanh-cyber.github.io/edu-radar/",
+  "method": "Interactive browser controls through CUA; physical mobile hardware not used",
+  "desktop_browser": {
+    "engine": "Chrome",
+    "inner_width": 1470,
+    "client_width": 1455,
+    "document_width": 1455,
+    "console_errors": 0
+  },
+  "mobile_browser_sizes": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "client_width": 375,
+      "document_width": 375
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "client_width": 360,
+      "document_width": 360
+    }
+  ],
+  "mobile_physical_device_tested": false,
+  "browser_checks": {
+    "category_options": 13,
+    "today_events_on_2026_12_31": 2,
+    "calendar_2027_01_11_events": 6,
+    "seven_day_registration_deadlines": 2,
+    "unverified_countdowns": 0,
+    "follow_retained_after_reload": true,
+    "timeline_initial_date_groups": 15,
+    "timeline_after_load_more": 30,
+    "undated_records": 206,
+    "zero_result_empty_state": true,
+    "mobile_international_study_filter_records": 1,
+    "console_errors": 0
+  }
+}
