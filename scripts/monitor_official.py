@@ -118,10 +118,10 @@ def patrol(sources,previous,fetch):
 def summary(report):
     lines=['# EDU RADAR 官方來源巡檢','',report['checkedAtTaipei'],'',
            '比對已保存的內容指紋；變動及錯誤一律待人工複核。沒有自動改寫活動、日期或倒數資格。','',
-           '| 官方來源 | 結果 | HTTP |','|---|---|---|']
+           '| 官方來源 | 日期已核定 | 結果 | HTTP |','|---|---|---|---|']
     for r in report['results']:
         label=r['publisher'].replace('|','／').replace('\n',' ')
-        lines.append(f"| {label} | {r['comparison']} | {r.get('httpStatus','—')} |")
+        lines.append(f"| {label} | {'是' if r.get('dateVerified') else '否（僅觀察）'} | {r['comparison']} | {r.get('httpStatus','—')} |")
     lines+=['','完整JSON記錄於工作日誌；僅保存雜湊／HTTP資訊，不轉載公告全文。',
             'first-observation＝首次取得指紋；不是日期已核定。changed-needs-review＝相對保存基準變動，未必為考試時程變動。']
     return '\n'.join(lines)+'\n'
@@ -132,13 +132,18 @@ def main():
     parser.add_argument('--baseline',type=Path,default=ROOT/'_ref/monitor-baseline.json')
     parser.add_argument('--save-baseline',action='store_true',help='Save successful content fingerprints only; never approves dates')
     args=parser.parse_args()
-    sources=json.loads((ROOT/'src/verified-dates.json').read_text())['sources']
+    verified=json.loads((ROOT/'src/verified-dates.json').read_text())['sources']
+    watch=json.loads((ROOT/'src/patrol-sources.json').read_text())['watch']
+    clash=set(verified)&set(watch)
+    if clash:raise SystemExit('Watch-list keys must not shadow verified sources: '+', '.join(sorted(clash)))
+    sources={**verified,**watch}
     previous=json.loads(args.baseline.read_text()).get('sources',{}) if args.baseline.exists() else {}
     fetcher=Fetcher([s['url'] for s in sources.values()])
     results=patrol(sources,previous,fetcher.inspect)
+    for r in results:r['dateVerified']=r['id'] in verified
     now=datetime.now(timezone.utc)
     report={'checkedAtUtc':now.isoformat(),'checkedAtTaipei':now.astimezone(ZoneInfo('Asia/Taipei')).isoformat(),
-            'scope':'Six explicitly reviewed major exam/admission sources; not all 710 records',
+            'scope':f'{len(verified)} date-verified sources plus {len(watch)} watch-list sources; not all 710 records',
             'baseline':'Saved content fingerprints, not an official-date approval','automaticEventChanges':False,'results':results}
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

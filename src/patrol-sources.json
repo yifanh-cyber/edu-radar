@@ -1,0 +1,157 @@
+{
+  "scope": "Read-only watch list. These URLs are patrolled for content changes only. Unlike src/verified-dates.json, nothing here grants official-date status, countdown eligibility or any event change; every difference is a manual review candidate.",
+  "excluded": "Bare homepages and login pages are deliberately omitted: a homepage change is not an event change (see _ref/V2_PLAN.md).",
+  "watch": {
+    "toeic2027": {
+      "publisher": "TOEIC 臺灣測驗服務",
+      "title": "2027 年多益聽力與閱讀測驗日期",
+      "url": "https://www.toeic.com.tw/toeic/listening-reading/event/2027-test-dates/",
+      "relatedRecords": 152,
+      "category": "英語檢定"
+    },
+    "toeflPrimary": {
+      "publisher": "TOEFL 臺灣測驗服務",
+      "title": "TOEFL Primary 報名與測驗日期",
+      "url": "https://www.toefl.com.tw/primary/toefl-primary-registration-date",
+      "relatedRecords": 72,
+      "category": "英語檢定"
+    },
+    "toeflJunior": {
+      "publisher": "TOEFL 臺灣測驗服務",
+      "title": "TOEFL Junior 報名與測驗日期",
+      "url": "https://www.toefl.com.tw/junior/toefl-junior-registration-date",
+      "relatedRecords": 56,
+      "category": "英語檢定"
+    },
+    "delfDalf": {
+      "publisher": "台灣法國文化協會",
+      "title": "DELF / DALF 法語檢定考期",
+      "url": "https://www.alliancefrancaise.org.tw/services/delf-dalf-zh/",
+      "relatedRecords": 24,
+      "category": "第二外語檢定"
+    },
+    "tocflSignup": {
+      "publisher": "華語文能力測驗",
+      "title": "TOCFL 報名時程公告",
+      "url": "https://tocfl.edu.tw/tocfl/index.php/sign_up/tw/list",
+      "relatedRecords": 11,
+      "category": "第二外語檢定"
+    },
+    "twgpsLanguage": {
+      "publisher": "教育部國民及學前教育署",
+      "title": "第二外語相關公告",
+      "url": "https://twgps.moe.edu.tw/Post/31777",
+      "relatedRecords": 4,
+      "category": "第二外語檢定"
+    },
+    "sivsScience": {
+      "publisher": "國立員林高級中學（公文轉知）",
+      "title": "自然科學競賽公文附件",
+      "url": "https://www.sivs.chc.edu.tw/ezfiles/0/1000/attach/14/pta_33237_8576600_44773.pdf",
+      "relatedRecords": 13,
+      "category": "自然科學競賽"
+    },
+    "twsfAttachment": {
+      "publisher": "國立臺灣科學教育館",
+      "title": "全國中小學科學展覽會公告附件",
+      "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+      "relatedRecords": 5,
+      "category": "自然科學競賽"
+    },
+    "chjhsScience": {
+      "publisher": "桃園市立中壢國民中學（公文轉知）",
+      "title": "自然科學競賽公告",
+      "url": "https://www.chjhs.tyc.edu.tw/modules/school/index.php?content_id=914&department_id=2&from_op=showlist",
+      "relatedRecords": 11,
+      "category": "自然科學競賽"
+    },
+    "tpmsoOlympiad": {
+      "publisher": "臺灣國際數理學科奧林匹亞競賽選訓計畫",
+      "title": "資訊與數理奧林匹亞公告首頁",
+      "url": "https://tpmso.k12ea.gov.tw/toi/",
+      "relatedRecords": 13,
+      "category": "程式及科技競賽"
+    },
+    "tpmsoToi9818": {
+      "publisher": "臺灣國際數理學科奧林匹亞競賽選訓計畫",
+      "title": "資訊奧林匹亞公告（2026-11-24）",
+      "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+      "relatedRecords": 3,
+      "category": "程式及科技競賽"
+    },
+    "tycGiftedNotice": {
+      "publisher": "桃園市政府教育局",
+      "title": "桃園市資優鑑定公告頁",
+      "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2071650",
+      "relatedRecords": 13,
+      "category": "國小資優鑑定"
+    },
+    "ilcGifted": {
+      "publisher": "宜蘭縣特殊教育資源中心",
+      "title": "宜蘭縣資優鑑定公告列表",
+      "url": "https://aff.ilc.edu.tw/spsco/userRead.aspx",
+      "relatedRecords": 5,
+      "category": "國小資優鑑定／國中資優鑑定"
+    },
+    "athleticsEvents": {
+      "publisher": "中華民國田徑協會",
+      "title": "賽事行事曆",
+      "url": "https://www.athletics.org.tw/public/Events.aspx?type=100",
+      "relatedRecords": 7,
+      "category": "多元及國際競賽"
+    },
+    "arteComp152": {
+      "publisher": "國立臺灣藝術教育館",
+      "title": "全國學生競賽公告",
+      "url": "https://www.arte.gov.tw/pro2_comp.asp?KeyID=152",
+      "relatedRecords": 6,
+      "category": "多元及國際競賽"
+    },
+    "arteMusic": {
+      "publisher": "國立臺灣藝術教育館",
+      "title": "全國學生音樂比賽網",
+      "url": "https://web.arte.gov.tw/Music/default.asp",
+      "relatedRecords": 3,
+      "category": "多元及國際競賽"
+    },
+    "hhshLanguage": {
+      "publisher": "嘉義縣立番路國民中學（公文轉知）",
+      "title": "語文及閱讀競賽公告",
+      "url": "https://www.hhsh.cy.edu.tw/modules/tadnews/index.php?nsn=1707",
+      "relatedRecords": 6,
+      "category": "語文及閱讀競賽"
+    },
+    "cef16327": {
+      "publisher": "九九文教基金會",
+      "title": "數學競賽公告 16327",
+      "url": "https://www.99cef.org.tw/16327/",
+      "relatedRecords": 5,
+      "category": "數學競賽"
+    },
+    "cef16569": {
+      "publisher": "九九文教基金會",
+      "title": "數學競賽公告 16569",
+      "url": "https://www.99cef.org.tw/16569/",
+      "relatedRecords": 4,
+      "category": "數學競賽"
+    },
+    "tmoNews": {
+      "publisher": "WMI 臺灣賽務",
+      "title": "WMI 賽務公告",
+      "url": "https://www.tmo.com.tw/main/news_detail/60418900-95ec-11f1-9fff-eadfee730053",
+      "relatedRecords": 3,
+      "category": "數學競賽"
+    },
+    "tcfshEnglish": {
+      "publisher": "國立臺中第一高級中等學校",
+      "title": "英語檢定相關公告",
+      "url": "https://tcfsh.tc.edu.tw/p/404-1076-638233.php",
+      "relatedRecords": 2,
+      "category": "英語檢定"
+    }
+  },
+  "manualOnly": {
+    "testDaf": "https://www.goethe.de/ins/tw/cn/spr/prf/testdaf.html 對本巡檢 User-Agent 回應 HTTP 403，不繞過；TestDaF 考期（12筆相關紀錄）一律人工查核。",
+    "vexIq": "https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4676.html 對本巡檢 User-Agent 回應 HTTP 403，不繞過；VEX IQ 賽期（3筆相關紀錄）一律人工查核。"
+  }
+}

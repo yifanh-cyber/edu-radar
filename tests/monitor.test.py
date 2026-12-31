@@ -1,8 +1,11 @@
 from pathlib import Path
-import sys,unittest
+import json,sys,unittest
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from monitor_official import fingerprint,classify,patrol,wire_url,GuardedRedirect
+from projection import approved_url
 from urllib.request import Request
+
+ROOT=Path(__file__).resolve().parents[1]
 
 class MonitorTests(unittest.TestCase):
     def test_ignores_script_changes_but_detects_visible_date_change(self):
@@ -30,5 +33,15 @@ class MonitorTests(unittest.TestCase):
         with self.assertRaises(ValueError):redirect.redirect_request(Request('https://cap.rcpet.edu.tw/'),None,302,'Found',{},'https://example.com/')
         with self.assertRaises(ValueError):wire_url('http://cap.rcpet.edu.tw/')
         self.assertIn('%E5',wire_url('https://cap.rcpet.edu.tw/學測.pdf'))
+    def test_watch_list_is_official_only_and_never_grants_date_status(self):
+        policy=json.loads((ROOT/'src/source-policy.json').read_text())
+        watch=json.loads((ROOT/'src/patrol-sources.json').read_text())['watch']
+        verified=json.loads((ROOT/'src/verified-dates.json').read_text())
+        self.assertEqual(set(watch)&set(verified['sources']),set())
+        patched={p['source'] for p in verified['records'].values()}
+        for key,source in watch.items():
+            self.assertTrue(approved_url(source['url'],policy),key)
+            self.assertEqual(wire_url(source['url']).split('?')[0].count('://'),1,key)
+            self.assertNotIn(key,patched)
 
 if __name__=='__main__':unittest.main()

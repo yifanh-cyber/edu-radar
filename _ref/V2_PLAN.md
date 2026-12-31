@@ -34,6 +34,25 @@ scripts/monitor_official.py使用Python標準函式庫，來源直接讀src/veri
 - https://docs.github.com/en/actions/concepts/billing-and-usage
 - https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
 
+## 第二階段：觀察清單擴充（2026-12-31）
+
+巡檢來源原本只讀`src/verified-dates.json`，等於「要先核定日期才能被巡檢」，造成雞生蛋問題。
+新增`src/patrol-sources.json`的`watch`觀察清單與之脫鉤：清單內的網址只做內容指紋比對，
+**不授予任何官方日期資格、不列入倒數、不改動事件**；報告新增「日期已核定」欄位區分兩者，
+測試`test_watch_list_is_official_only_and_never_grants_date_status`強制觀察清單
+必須通過連結政策、不得與已核定來源重名、不得被任何紀錄當作查核來源。
+
+目前21份觀察來源涵蓋英語檢定、第二外語檢定、自然科學競賽、程式及科技競賽、數學競賽、
+語文及閱讀競賽、多元及國際競賽與桃園／宜蘭資優公告，合計約440筆相關紀錄。
+依「首頁變動不視為活動異動」原則，純首頁與登入頁一律不納入。
+
+兩份來源對本巡檢User-Agent回應HTTP 403，依不繞過防爬限制的規定移出清單、改列`manualOnly`：
+歌德學院TestDaF考期（12筆）與VEX IQ賽期（3筆），一律人工查核。
+
+2026-12-31本機實測28份來源：3份`unchanged`、21份`first-observation`建立首次指紋、
+3份`robots-disallowed`、1份`fetch-error`（www.tyc.edu.tw逾時，同日前一次為HTTP 200，判為暫時性）。
+已人工確認後執行`--save-baseline`，保存24份內容指紋。
+
 後續才擴充其餘官方來源，建立更精確的公告區塊與日期候選人工審核介面。
 
 ## 排程授權狀態

@@ -51,4 +51,4 @@ Netlify 備用：使用 `netlify.toml`，Publish directory 為 `public`。新增
 
 請先讀 `AGENTS.md`、`_ref/HANDOFF_CLAUDE_CODE.md`、`_ref/DATA_STRUCTURE.md` 與 `_ref/ACCEPTANCE.md`。不可刪除或改寫原始備份；資料變更必須具備來源與可追溯紀錄。
 
-民間整理／商業網站不放前台連結，唯一可接受的商業例外為逗點教室；目前未新增未確認的逗點網址。V2.0已接續實作6份主要官方來源的只讀巡檢首版，可執行 `npm run patrol`；實測3份成功、3份依robots規則跳過。每日排程已啟用（`.github/workflows/official-patrol.yml`，臺灣時間每日07:17，另可手動觸發），雲端首次執行結果與本機一致。巡檢只產生待人工複核的差異，不會自動更改事件、日期或倒數資格。詳見 `_ref/V2_PLAN.md`。
+民間整理／商業網站不放前台連結，唯一可接受的商業例外為逗點教室；目前未新增未確認的逗點網址。V2.0 只讀巡檢可執行 `npm run patrol`，涵蓋 7 份已核定日期的來源與 `src/patrol-sources.json` 的 21 份觀察來源。觀察來源**只比對內容指紋，不授予官方日期資格、不列入倒數**；報告以「日期已核定」欄位區分。對巡檢 User-Agent 回應 403 的來源一律移出清單改為人工查核，不繞過防爬限制。每日排程已啟用（`.github/workflows/official-patrol.yml`，臺灣時間每日07:17，另可手動觸發）。巡檢只產生待人工複核的差異，不會自動更改事件、日期或倒數資格。詳見 `_ref/V2_PLAN.md`。
