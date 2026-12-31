@@ -38,4 +38,8 @@ scripts/monitor_official.py使用Python標準函式庫，來源直接讀src/veri
 
 ## 排程授權狀態
 
-2026-12-31實際發布時，GitHub拒絕OAuth App新增workflow，理由為現有scope缺少workflow。未擴大帳號權限，未啟用排程。完整設定先保存在_ref/github-official-patrol.yml，巡檢程式與實測報告照常交付。使用者同意新增GitHub workflow授權後，才將此設定移入.github/workflows並發布，手動觸發一次確認雲端結果。
+2026-12-31首次發布時，GitHub拒絕OAuth App新增workflow，理由為現有scope缺少workflow。未擴大CLI權限，改由使用者於GitHub網頁直接建立`.github/workflows/official-patrol.yml`（commit 122a3fe），內容與`_ref/github-official-patrol.yml`相同。
+
+**排程已啟用。** 同日手動觸發run 52931672457於ubuntu-latest成功，耗時25秒：離線測試5項通過，6份來源中大考中心、分發委員會、技專測驗中心取得HTTP200且相對保存基準`unchanged`；會考、甄選會繁星／申請3份維持`robots-disallowed`並標示需人工複核，雲端與本機結果一致。未自動新增或更改任何事件、日期與倒數資格。
+
+後續排程為每天UTC23:17（臺灣翌日07:17）。GitHub排程可能延遲，公開repository久無活動時可能自動停用，須以實際Actions紀錄為準，不視為具到點保證的監控服務。
