@@ -6,6 +6,14 @@ test('Taiwan date changes at UTC 16:00, independent of host timezone', () => {
   assert.equal(C.taipeiDate(new Date('2026-12-31T15:59:59Z')), '2026-12-31');
   assert.equal(C.taipeiDate(new Date('2026-12-31T16:00:00Z')), '2027-01-01');
 });
+test('visible Taiwan clock and daily quote rotate at Taiwan midnight',()=>{
+  assert.equal(C.taipeiTime(new Date('2026-12-31T15:59:59Z')),'23:59:59');
+  assert.equal(C.taipeiTime(new Date('2026-12-31T16:00:00Z')),'00:00:00');
+  assert.equal(C.dailyIndex('2026-12-31',12),0);
+  assert.equal(C.dailyIndex('2027-01-01',12),1);
+  assert.equal(C.dailyIndex('2027-01-12',12),0);
+  assert.equal(C.dailyIndex('2026-12-30',12),11);
+});
 test('reject impossible and non-exact dates, accept leap day', () => {
   for (const d of ['2027-02-29','2027-13-01','2027-01','2027/01/11','']) assert.equal(C.validDate(d),false);
   assert.equal(C.validDate('2028-02-29'),true);

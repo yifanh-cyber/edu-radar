@@ -3,6 +3,8 @@
   const C = RadarCore;
   const $ = id => document.getElementById(id);
   const all = selector => [...document.querySelectorAll(selector)];
+  const dailyData=JSON.parse($('daily-data').textContent);
+  let dailyRenderedDate='';
   const filterState = {category:'全部', city:'全部', period:'全部'};
   let deadlineWindow = 30, timelineOrder = 'asc';
   let today = C.taipeiDate();
@@ -42,6 +44,31 @@
   }
   function empty(target, message) {
     target.replaceChildren(node('p', message, 'empty-state'));
+  }
+  function holidaysOn(date){return dailyData.holidays.filter(h=>h.date===date);}
+  function renderDaily(){
+    const quote=dailyData.quotes[C.dailyIndex(today,dailyData.quotes.length)];
+    if(quote){
+      $('quote-zh').textContent=quote.text;
+      $('quote-author').textContent=quote.author;
+      $('quote-role').textContent=quote.role;
+      $('quote-reflection').textContent='給今天的你｜'+quote.reflection;
+      $('quote-original').textContent=quote.original;
+      $('quote-credit').textContent=quote.sourceLabel+' · '+quote.translation;
+    }
+    const current=holidaysOn(today);
+    $('special-day-today').textContent=current.length?'今天・'+current.map(h=>h.name).join('／'):'近期重要節日';
+    const upcoming=dailyData.holidays.filter(h=>h.date>=today).slice(0,3);
+    const target=$('holiday-list');target.replaceChildren();
+    upcoming.forEach(h=>{
+      const row=node('div',undefined,'holiday-row');
+      const distance=C.daysBetween(h.date,today);
+      row.append(node('span',distance===0?'今天':distance===1?'明天':h.date.slice(5).replace('-',' / '),'holiday-when'),node('strong',h.name));
+      if(h.type==='observance')row.append(node('small','節日提醒，非國定假日'));
+      target.append(row);
+    });
+    if(!upcoming.length)target.append(node('p','目前尚無已建檔的近期節日。','muted'));
+    dailyRenderedDate=today;
   }
   function isDated(e) { return e.dateValid === '1' && C.validDate(e.date); }
   function future(e) { return isDated(e) && e.date >= today; }
@@ -117,6 +144,11 @@
       button.setAttribute('aria-pressed', String(cell.date === selectedDate));
       button.setAttribute('aria-label', cell.date + '，' + list.length + ' 筆事件' + (cell.date === today ? '，今日' : ''));
       button.append(node('span', String(Number(cell.date.slice(8))), 'day-number'));
+      const holidays=holidaysOn(cell.date);
+      if(holidays.length){
+        button.classList.add('has-holiday');
+        holidays.forEach(h=>button.append(node('span','✦ '+h.name,'calendar-holiday')));
+      }
       if (list.length) {
         button.append(node('span', list.length + ' 筆', 'day-count'));
         const dots = node('span', undefined, 'day-dots'); dots.setAttribute('aria-hidden', 'true');
@@ -131,10 +163,13 @@
         button.append(labels);
         button.setAttribute('aria-label',cell.date+'，'+list.length+' 筆事件：'+list.map(e=>e.title).join('；'));
       }
+      if(holidays.length)button.setAttribute('aria-label',button.getAttribute('aria-label')+'；節日：'+holidays.map(h=>h.name).join('、'));
       return button;
     }));
     $('selected-date').textContent = selectedDate.replaceAll('-', ' / ');
     renderCards($('day-events'), map.get(selectedDate) || [], {empty: '這一天沒有符合篩選的情報。沒有資料不代表沒有活動。'});
+    const dayHolidays=holidaysOn(selectedDate);
+    if(dayHolidays.length)$('day-events').prepend(node('div','✦ '+dayHolidays.map(h=>h.name).join('／')+'。'+dailyData.holidayScope,'calendar-holiday-detail'));
     if (focusDate) $('calendar-grid').querySelector('[data-date="' + focusDate + '"]')?.focus();
   }
   function renderTimeline() {
@@ -173,6 +208,7 @@
   }
   function renderActive() {
     const key = currentView();
+    $('daily-content').hidden=key!=='today';
     $('exam-spotlight').hidden = key !== 'today';
     if (key === 'today') renderCards($('verified-exams'), sorted(filtered.filter(e=>['radar-0090','radar-0266','radar-0337','radar-0665'].includes(e.id) && C.isFormal(e))), {compact:true,empty:'目前篩選沒有符合的全國升學考試。清除篩選可查看學測、統測、會考與分科。'});
     Object.keys(metadata).forEach(id => { $('view-' + id).hidden = id !== key; });
@@ -260,11 +296,15 @@
   });
   window.addEventListener('hashchange', () => { renderActive(); window.scrollTo({top:0}); });
   function tick() {
-    const next = C.taipeiDate();
-    $('clock-date').textContent = next.replaceAll('-', '.') + ' · 臺灣時間';
+    const now=new Date();
+    const next = C.taipeiDate(now);
+    $('clock-time').textContent=C.taipeiTime(now);
+    $('clock-time').dateTime=now.toISOString();
+    $('clock-date').textContent=next.replaceAll('-','.')+' '+new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',weekday:'long'}).format(now);
     if (next !== today) { today = next; update(); }
+    if(dailyRenderedDate!==today)renderDaily();
   }
   document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
-  window.setInterval(tick, 30000);
+  window.setInterval(tick, 1000);
   syncTiles(); tick(); update();
 })();

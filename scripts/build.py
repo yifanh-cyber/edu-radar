@@ -13,6 +13,9 @@ rows,audit=project_records(baseline,verification,policy)
 assert len(re.findall(r'<article\b', rows)) == 710
 shell = (ROOT / 'src/shell.html').read_text().replace('V1.7.5','V'+version)
 controls=(ROOT/'src/filters.html').read_text()
+daily=json.loads((ROOT/'src/daily.json').read_text())
+# Source URLs for quotes stay in the source audit; no commercial quote links on the site.
+public_daily={**daily,'quotes':[{k:v for k,v in q.items() if k!='sourceUrl'} for q in daily['quotes']]}
 for id,key in [('category','CATEGORY'),('city','CITY'),('period','PERIOD')]:
     legacy=re.search(r'<select id="'+id+'">(.*?)</select>',baseline,re.S).group(1)
     values=[html.unescape(v) for v in re.findall(r'<option>(.*?)</option>',legacy)]
@@ -25,6 +28,7 @@ for key, value in {
     'CONTROLS': controls,
     'NOTES': (ROOT / 'src/legacy-notes.html').read_text(),
     'ROWS': rows,
+    'DAILY_DATA': json.dumps(public_daily,ensure_ascii=False).replace('</','<\\/'),
 }.items():
     shell = shell.replace('/* ' + key + ' */', value)
 (ROOT / 'public/index.html').write_text(shell)

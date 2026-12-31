@@ -12,6 +12,13 @@
   function daysBetween(date, today) {
     return validDate(date) && validDate(today) ? Math.round((Date.parse(date) - Date.parse(today)) / DAY) : null;
   }
+  function taipeiTime(now = new Date()) {
+    return new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(now);
+  }
+  function dailyIndex(today, length) {
+    const days=daysBetween(today,'2026-12-31');
+    return days===null || !Number.isInteger(length) || length<1 ? 0 : ((days%length)+length)%length;
+  }
   function safeURL(value) {
     try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (_) { return ''; }
   }
@@ -39,7 +46,7 @@
       return {date: d.toISOString().slice(0, 10), inMonth: d.getUTCMonth() === month};
     });
   }
-  const api = {validDate, taipeiDate, daysBetween, safeURL, isFormal, isDeadline, isExam, countdown, monthCells};
+  const api = {validDate, taipeiDate, taipeiTime, dailyIndex, daysBetween, safeURL, isFormal, isDeadline, isExam, countdown, monthCells};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.RadarCore = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
