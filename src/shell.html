@@ -11,7 +11,24 @@
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
 <aside class="sidebar">
-  <a class="brand" href="#today"><span class="radar-mark" aria-hidden="true">◉</span><span>EDU RADAR<small>教育雷達</small></span></a>
+  <a class="brand" href="#today"><span class="radar-mark" aria-hidden="true">
+    <svg viewBox="0 0 72 72" fill="none" focusable="false">
+      <defs>
+        <radialGradient id="radarFace"><stop stop-color="#234b4d"/><stop offset="1" stop-color="#102f37"/></radialGradient>
+        <linearGradient id="radarSweep" x1="36" y1="7" x2="62" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#90f2cf" stop-opacity="0"/><stop offset="1" stop-color="#90f2cf" stop-opacity=".62"/></linearGradient>
+        <filter id="radarGlow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="1.6"/></filter>
+      </defs>
+      <circle cx="36" cy="36" r="31" fill="url(#radarFace)" stroke="#77b6a8" stroke-opacity=".28"/>
+      <g stroke="#90c7b6" stroke-width="1.3"><path d="M36 2v4M36 66v4M2 36h4M66 36h4M12 12l3 3M57 57l3 3M12 60l3-3M57 15l3-3"/></g>
+      <g stroke="#8bc9b6" stroke-width=".7"><circle cx="36" cy="36" r="26" opacity=".7"/><circle cx="36" cy="36" r="17" opacity=".4"/><circle cx="36" cy="36" r="8" opacity=".4"/><path d="M36 10v52M10 36h52" opacity=".28" stroke-dasharray="2 3"/></g>
+      <g class="radar-sweep"><path d="M36 36V10A26 26 0 0 1 62 36Z" fill="url(#radarSweep)"/><path d="M36 36h26" stroke="#b5ffe1" stroke-width="1.2"/><path d="M36 36h26" stroke="#94ffdb" stroke-width="2" opacity=".7" filter="url(#radarGlow)"/></g>
+      <g class="radar-blip radar-blip-one"><circle cx="49" cy="24" r="4.5" stroke="#a2f5d1" stroke-width=".7" opacity=".45"/><circle cx="49" cy="24" r="2.2" fill="#c1ffe1"/><circle cx="49" cy="24" r="3" fill="#96ffce" opacity=".7" filter="url(#radarGlow)"/></g>
+      <g class="radar-blip radar-blip-two"><circle cx="24" cy="45" r="3.2" stroke="#a2f5d1" stroke-width=".7" opacity=".45"/><circle cx="24" cy="45" r="1.6" fill="#adf6d4"/></g>
+      <circle class="radar-blip radar-blip-three" cx="50" cy="48" r="1.5" fill="#bcebd4"/>
+      <circle cx="36" cy="36" r="2.8" fill="#d8ffeb"/><circle cx="36" cy="36" r="3.5" fill="#a5ffcd" opacity=".6" filter="url(#radarGlow)"/>
+      <path d="M5 28A32 32 0 0 1 28 5M44 67a32 32 0 0 0 23-23" stroke="#b1e7cd" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+  </span><span>EDU RADAR<small>教育雷達</small></span></a>
   <p class="nav-label">YOUR EDUCATION, ON RADAR</p>
   <nav aria-label="主選單">
     <a href="#today" data-view="today"><span aria-hidden="true">◈</span><span>TODAY 今日情報</span></a>
