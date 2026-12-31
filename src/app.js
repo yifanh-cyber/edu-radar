@@ -47,14 +47,27 @@
   }
   function holidaysOn(date){return dailyData.holidays.filter(h=>h.date===date);}
   function renderDaily(){
-    const quote=dailyData.quotes[C.dailyIndex(today,dailyData.quotes.length)];
+    const quote=dailyData.quotes[C.dailyIndex(today,dailyData.quotes)];
+    $('quote-edition').textContent='每天一則不重複 · 2027 全年已安排';
     if(quote){
+      $('quote-kind').textContent=quote.kind==='synopsis'?'觀點摘意 · 非逐字引言':quote.translation;
       $('quote-zh').textContent=quote.text;
       $('quote-author').textContent=quote.author;
       $('quote-role').textContent=quote.role;
-      $('quote-reflection').textContent='給今天的你｜'+quote.reflection;
-      $('quote-original').textContent=quote.original;
+      $('quote-reflection').hidden=!quote.reflection;
+      $('quote-reflection').textContent=quote.reflection?'給今天的你｜'+quote.reflection:'';
+      $('quote-original').textContent=quote.original||'EDU RADAR 依原演說／文章整理的中文觀點摘要，並非人物逐字說過的句子。';
+      $('quote-original').lang=quote.original?'en':'zh-Hant';
       $('quote-credit').textContent=quote.sourceLabel+' · '+quote.translation;
+    }else{
+      $('quote-kind').textContent='內容更新中';
+      $('quote-zh').textContent='這一天的信念尚未排定。';
+      $('quote-author').textContent='EDU RADAR';
+      $('quote-role').textContent='下一年度內容整理中';
+      $('quote-reflection').hidden=true;
+      $('quote-original').textContent='不循環使用過期內容，也不自動編造名人引言。';
+      $('quote-credit').textContent='已排定期間：'+dailyData.quoteStart+' 至 '+dailyData.quoteEnd;
+      $('quote-edition').textContent='已排定內容至 '+dailyData.quoteEnd;
     }
     const current=holidaysOn(today);
     $('special-day-today').textContent=current.length?'今天・'+current.map(h=>h.name).join('／'):'近期重要節日';

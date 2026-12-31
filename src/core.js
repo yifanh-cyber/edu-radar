@@ -15,9 +15,9 @@
   function taipeiTime(now = new Date()) {
     return new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(now);
   }
-  function dailyIndex(today, length) {
-    const days=daysBetween(today,'2026-12-31');
-    return days===null || !Number.isInteger(length) || length<1 ? 0 : ((days%length)+length)%length;
+  function dailyIndex(today, entries) {
+    // Explicit publication dates: never wrap a short bank or silently reuse last year's entry.
+    return validDate(today) && Array.isArray(entries) ? entries.findIndex(q => q.date === today) : -1;
   }
   function safeURL(value) {
     try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (_) { return ''; }
