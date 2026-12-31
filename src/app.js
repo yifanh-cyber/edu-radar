@@ -123,6 +123,13 @@
         if (list.some(C.isFormal)) dots.append(node('i', undefined, 'dot'));
         if (list.some(e => !C.isFormal(e))) dots.append(node('i', undefined, 'dot pending'));
         button.append(dots);
+        const labels=node('span',undefined,'calendar-items');
+        list.forEach(e=>{
+          const label=node('span',e.title,'calendar-item'+(C.isFormal(e)?'':' pending'));
+          label.title=e.title;labels.append(label);
+        });
+        button.append(labels);
+        button.setAttribute('aria-label',cell.date+'，'+list.length+' 筆事件：'+list.map(e=>e.title).join('；'));
       }
       return button;
     }));
