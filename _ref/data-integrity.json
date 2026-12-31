@@ -4,7 +4,7 @@
   "original_backup_unchanged": true,
   "records": 710,
   "original_record_identity_and_categories_preserved": true,
-  "officially_verified_records": 34,
+  "officially_verified_records": 43,
   "commercial_aggregation_links_in_public_site": 0,
   "select_controls": 0,
   "categories": {
@@ -29,9 +29,9 @@
     "官方來源無確切日期": 2
   },
   "public_statuses": {
-    "官方來源有日期": 439,
+    "官方來源有日期": 430,
     "日期待複核": 32,
-    "官方已查證": 34,
+    "官方已查證": 43,
     "待查核": 203,
     "官方來源無確切日期": 2
   }

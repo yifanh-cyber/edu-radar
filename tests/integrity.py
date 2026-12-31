@@ -41,4 +41,4 @@ for link in p.links:
 for key,day in {'radar-0090':'2027-01-22','radar-0266':'2027-05-15','radar-0337':'2027-07-10','radar-0665':'2027-04-24'}.items():assert verification['records'][key]['date']==day
 report={'version':version,'original_sha256':hashlib.sha256(original).hexdigest(),'original_backup_unchanged':True,'records':710,'original_record_identity_and_categories_preserved':True,'officially_verified_records':len(verification['records']),'commercial_aggregation_links_in_public_site':0,'select_controls':0,'categories':dict(counts),'original_statuses':dict(Counter(e['data-status'] for e in base.data)),'public_statuses':dict(Counter(e['data-status'] for e in p.data))}
 (root/'_ref/data-integrity.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-print('PASS: 710 identities, 13 categories, immutable baseline, 34 official verifications, no private aggregation links or dropdowns.')
+print('PASS: 710 identities, 13 categories, immutable baseline, '+str(len(verification['records']))+' official verifications, no private aggregation links or dropdowns.')
