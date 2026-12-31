@@ -1,0 +1,44 @@
+{
+  "capturedAt": "2026-12-31T02:43:08.852534+00:00",
+  "sources": {
+    "ceec116": {
+      "id": "ceec116",
+      "publisher": "大學入學考試中心",
+      "url": "https://www.ceec.edu.tw/files/file_pool/1/0q215601929252011195/116學年度簡章.pdf",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 4432503,
+      "sha256": "16ed5d99decf2a2635a7312d34889719fa59d1fc023d208ba9dfd0cd74dd7fa3",
+      "finalUrl": "https://www.ceec.edu.tw/files/file_pool/1/0q215601929252011195/116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%B0%A1%E7%AB%A0.pdf",
+      "comparison": "first-observation",
+      "reviewRequired": false
+    },
+    "uac116": {
+      "id": "uac116",
+      "publisher": "大學考試入學分發委員會",
+      "url": "https://www.uac.edu.tw/flow.htm",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 26856,
+      "sha256": "707b1d8f031bedab187e1a0c2064b44dba7d5338df2124b48be9c86dd14d3c11",
+      "finalUrl": "https://www.uac.edu.tw/flow.htm",
+      "comparison": "first-observation",
+      "reviewRequired": false
+    },
+    "tcte116": {
+      "id": "tcte116",
+      "publisher": "技專校院入學測驗中心",
+      "url": "https://www.tcte.edu.tw/index.php?mod=TVETest/SelfSelectSubject",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 34270,
+      "sha256": "bbe19b845195afde28f39ac4c8acd670e28df429c129d7b409bf3ce122f54c28",
+      "finalUrl": "https://www.tcte.edu.tw/index.php?mod=TVETest/SelfSelectSubject",
+      "comparison": "first-observation",
+      "reviewRequired": false
+    }
+  }
+}

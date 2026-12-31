@@ -5,7 +5,8 @@
   "description": "EDU RADAR 教育雷達 — continuation of the original v1.7.3 dataset",
   "scripts": {
     "build": "python3 scripts/build.py",
-    "test": "node --test tests/core.test.js && python3 tests/integrity.py && python3 tests/daily_content.py",
-    "start": "python3 -m http.server 8175 --directory public --bind 127.0.0.1"
+    "test": "node --test tests/core.test.js && python3 tests/integrity.py && python3 tests/daily_content.py && python3 tests/monitor.test.py",
+    "start": "python3 -m http.server 8175 --directory public --bind 127.0.0.1",
+    "patrol": "python3 scripts/monitor_official.py"
   }
 }

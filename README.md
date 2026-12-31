@@ -51,4 +51,4 @@ Netlify 備用：使用 `netlify.toml`，Publish directory 為 `public`。新增
 
 請先讀 `AGENTS.md`、`_ref/HANDOFF_CLAUDE_CODE.md`、`_ref/DATA_STRUCTURE.md` 與 `_ref/ACCEPTANCE.md`。不可刪除或改寫原始備份；資料變更必須具備來源與可追溯紀錄。
 
-民間整理／商業網站不放前台連結，唯一可接受的商業例外為逗點教室；目前未新增未確認的逗點網址。V2.0 官方巡檢在目前公開站驗收完成後接續，範圍與安全界線詳見 `_ref/V2_PLAN.md`。
+民間整理／商業網站不放前台連結，唯一可接受的商業例外為逗點教室；目前未新增未確認的逗點網址。V2.0已接續實作6份主要官方來源的只讀巡檢首版，可執行 `npm run patrol`；首次實測3份成功、3份依robots規則跳過。每日排程設定已備妥，發布需要額外GitHub workflow授權，目前未啟用。詳見 `_ref/V2_PLAN.md`。

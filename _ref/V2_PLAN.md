@@ -1,6 +1,6 @@
 # V2.0 官方網站自動巡檢
 
-前置：V1.7.5 公開站驗收通過。本文件為接續範圍，並不表示巡檢已執行。
+前置已完成：公開站瀏覽器驗收通過。2026-12-31接續實作只讀巡檢首版，第一階段範圍為6份已直接核對的主要升學官方來源，不表示全站710筆皆已自動巡檢。
 
 ## 第一階段
 
@@ -17,3 +17,25 @@
 ## 執行與交付
 
 優先採本 Repository 的排程 CI 或既有免費環境，需確認服務當時額度；需要新授權或付費先詢問使用者。產出來源清單、巡檢腳本、無網路測試 fixtures、差異報告與人工審查佇列。不得把連線成功說成日期查核完成。
+
+## 首版實作與實測
+
+scripts/monitor_official.py使用Python標準函式庫，來源直接讀src/verified-dates.json的6份正式來源。先查robots.txt，不允許／無法確認時跳過；只處理已登錄HTTPS來源與重新導向，限制18秒、8MB、低頻串行。HTML忽略script/style後正規化文字；PDF比對檔案指紋。不轉載公告全文，不自動新增或更改事件。
+
+執行npm run patrol，結果在work/monitor-report.json及.md。相對_ref/monitor-baseline.json的已保存內容指紋比較；這是相對保存基準的差異，不宣稱相對昨天或正式日期異動。確認內容後可人工執行--save-baseline，僅更新內容指紋，不授予正式日期資格。
+
+首次實測見monitor-first-run.json：大考中心、分發委員會、技專測驗中心3份取得HTTP200並建立指紋；會考及甄選會繁星／申請共3份因robots規則跳過並標示需要人工複核，未繞過限制。
+
+5個無網路測試檢查可見日期異動、腳本雜訊排除、失敗不當作未變動、基準不被巡檢自動更改、空白／偽PDF與非登錄重新導向。
+
+排程設定檔為_ref/github-official-patrol.yml（待授權後放入.github/workflows/official-patrol.yml）：每天UTC23:17（臺灣翌日07:17），另可手動執行。只使用public repository的標準ubuntu-latest、contents:read，不建立付費runner、cache或artifact。結果留在Actions工作摘要與日誌。排程是否已啟用及首次雲端結果需以實際Actions執行紀錄為準。GitHub排程可能延遲，公開repo久無活動可能暫停，並非具到點保證的監控服務。
+
+官方費用與排程規則查核：
+- https://docs.github.com/en/actions/concepts/billing-and-usage
+- https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
+
+後續才擴充其餘官方來源，建立更精確的公告區塊與日期候選人工審核介面。
+
+## 排程授權狀態
+
+2026-12-31實際發布時，GitHub拒絕OAuth App新增workflow，理由為現有scope缺少workflow。未擴大帳號權限，未啟用排程。完整設定先保存在_ref/github-official-patrol.yml，巡檢程式與實測報告照常交付。使用者同意新增GitHub workflow授權後，才將此設定移入.github/workflows並發布，手動觸發一次確認雲端結果。
