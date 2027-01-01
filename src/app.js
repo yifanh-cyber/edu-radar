@@ -30,7 +30,7 @@
   events.forEach(e => {
     const line = e.node.querySelector('.date');
     if (line) line.textContent = C.withWeekday(e.dateText);
-    e.node.querySelectorAll('p:not(.quality):not(.count)').forEach(p => { p.textContent = C.withWeekday(p.textContent); });
+    e.node.querySelectorAll('p:not(.count)').forEach(p => { p.textContent = C.withWeekday(p.textContent); });
   });
   const byId = new Map(events.map(e => [e.id, e]));
   saved = new Set([...saved].filter(id => byId.has(id)));
