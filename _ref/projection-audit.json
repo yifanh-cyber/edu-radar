@@ -1,6 +1,6 @@
 {
   "version": "1.7.6",
-  "verified_records": 60,
+  "verified_records": 74,
   "audit": [
     {
       "record_id": "radar-0001",
@@ -29,10 +29,8 @@
     },
     {
       "record_id": "radar-0006",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0007",
@@ -66,31 +64,23 @@
     },
     {
       "record_id": "radar-0013",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0014",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0015",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0016",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0017",
@@ -114,10 +104,8 @@
     },
     {
       "record_id": "radar-0021",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0022",
@@ -128,10 +116,8 @@
     },
     {
       "record_id": "radar-0023",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0024",
@@ -155,10 +141,8 @@
     },
     {
       "record_id": "radar-0028",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0029",
@@ -181,10 +165,8 @@
     },
     {
       "record_id": "radar-0032",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0033",
@@ -832,10 +814,8 @@
     },
     {
       "record_id": "radar-0157",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0158",
@@ -2706,10 +2686,8 @@
     },
     {
       "record_id": "radar-0527",
-      "verified_source": null,
-      "suppressed_urls": [
-        "https://study365.com.tw/article/tainan-116-junior-high-activities-overview"
-      ]
+      "verified_source": "tnEnroll116",
+      "suppressed_urls": []
     },
     {
       "record_id": "radar-0528",
@@ -3541,12 +3519,12 @@
     },
     {
       "record_id": "radar-0692",
-      "verified_source": null,
+      "verified_source": "cycGiftedEs116",
       "suppressed_urls": []
     },
     {
       "record_id": "radar-0693",
-      "verified_source": null,
+      "verified_source": "cycGiftedJs116",
       "suppressed_urls": []
     },
     {
@@ -3561,7 +3539,7 @@
     },
     {
       "record_id": "radar-0696",
-      "verified_source": null,
+      "verified_source": "khGiftedEs116",
       "suppressed_urls": []
     },
     {
