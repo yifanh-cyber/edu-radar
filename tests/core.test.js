@@ -25,6 +25,19 @@ test('visible Taiwan clock and daily quote rotate at Taiwan midnight',()=>{
     seen.add(entries[index].text);
   }
 });
+test('every displayed date carries its weekday, across separators, ranges and leap years', () => {
+  assert.equal(C.weekday('2027-01-01'),'五');
+  assert.equal(C.weekday('2027-01-03'),'日');
+  assert.equal(C.weekday('2028-02-29'),'二');
+  for (const bad of ['2027-02-29','2027-13-01','','2027/01/01',null,undefined]) assert.equal(C.weekday(bad),'');
+  assert.equal(C.withWeekday('2027-01-11'),'2027-01-11（一）');
+  assert.equal(C.withWeekday('2027-01-22 ～ 2027-01-24'),'2027-01-22（五） ～ 2027-01-24（日）');
+  assert.equal(C.withWeekday('2026/11/14 學藝活動（非錄取依據）；正式登記待查'),'2026/11/14（六） 學藝活動（非錄取依據）；正式登記待查');
+  // An impossible date must never be dressed up with a weekday it cannot have.
+  assert.equal(C.withWeekday('2027-02-29 測驗'),'2027-02-29 測驗');
+  assert.equal(C.withWeekday('年度簡章尚未公告'),'年度簡章尚未公告');
+  assert.equal(C.withWeekday(''),'');
+});
 test('reject impossible and non-exact dates, accept leap day', () => {
   for (const d of ['2027-02-29','2027-13-01','2027-01','2027/01/11','']) assert.equal(C.validDate(d),false);
   assert.equal(C.validDate('2028-02-29'),true);

@@ -19,6 +19,18 @@
     // Explicit publication dates: never wrap a short bank or silently reuse last year's entry.
     return validDate(today) && Array.isArray(entries) ? entries.findIndex(q => q.date === today) : -1;
   }
+  const WEEKDAYS = ['日', '一', '二', '三', '四', '五', '六'];
+  function weekday(date) {
+    // Calendar weekday read from the date string itself, so it never drifts with the viewer's timezone.
+    return validDate(date) ? WEEKDAYS[new Date(Date.parse(date + 'T00:00:00Z')).getUTCDay()] : '';
+  }
+  function withWeekday(text) {
+    // Presentation only: annotate every date inside a display string, keeping the original wording intact.
+    return String(text === null || text === undefined ? '' : text).replace(/\d{4}[-/]\d{2}[-/]\d{2}/g, match => {
+      const day = weekday(match.replaceAll('/', '-'));
+      return day ? match + '（' + day + '）' : match;
+    });
+  }
   function safeURL(value) {
     try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (_) { return ''; }
   }
@@ -46,7 +58,7 @@
       return {date: d.toISOString().slice(0, 10), inMonth: d.getUTCMonth() === month};
     });
   }
-  const api = {validDate, taipeiDate, taipeiTime, dailyIndex, daysBetween, safeURL, isFormal, isDeadline, isExam, countdown, monthCells};
+  const api = {validDate, taipeiDate, taipeiTime, dailyIndex, daysBetween, weekday, withWeekday, safeURL, isFormal, isDeadline, isExam, countdown, monthCells};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.RadarCore = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

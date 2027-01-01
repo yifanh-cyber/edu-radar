@@ -26,6 +26,8 @@
     details: [...node.querySelectorAll('p:not(.quality):not(.count)')].map(p => p.textContent).join(' '),
     search: node.textContent.toLocaleLowerCase('zh-TW')
   }));
+  // Weekdays are added at runtime so the built HTML keeps the baseline display text untouched.
+  events.forEach(e => { const line = e.node.querySelector('.date'); if (line) line.textContent = C.withWeekday(e.dateText); });
   const byId = new Map(events.map(e => [e.id, e]));
   saved = new Set([...saved].filter(id => byId.has(id)));
   let filtered = events;
@@ -76,7 +78,7 @@
     upcoming.forEach(h=>{
       const row=node('div',undefined,'holiday-row');
       const distance=C.daysBetween(h.date,today);
-      row.append(node('span',distance===0?'今天':distance===1?'明天':h.date.slice(5).replace('-',' / '),'holiday-when'),node('strong',h.name));
+      row.append(node('span',distance===0?'今天':distance===1?'明天':h.date.slice(5).replace('-',' / ')+'（'+C.weekday(h.date)+'）','holiday-when'),node('strong',h.name));
       if(h.type==='observance')row.append(node('small','節日提醒，非國定假日'));
       target.append(row);
     });
@@ -105,7 +107,7 @@
       const verified = e.status === '官方已查證';
       const badge = node('span', verified ? '✓ 官方已查證' : C.isFormal(e) ? '官方來源 · 沿用' : e.status, 'badge' + (C.isFormal(e) ? '' : ' pending'));
       meta.append(badge);
-      card.append(meta, node('h3', options.compact ? e.title.split('｜')[0] : e.title), node('p', e.dateText, 'event-date'));
+      card.append(meta, node('h3', options.compact ? e.title.split('｜')[0] : e.title), node('p', C.withWeekday(e.dateText), 'event-date'));
       if (e.details && !options.compact) card.append(node('p', e.details));
       if (e.verifiedAt) card.append(node('p', e.publisher + ' · 查核 ' + e.verifiedAt, 'verification-note'));
       if (C.isFormal(e) && options.countdown !== false) {
@@ -129,7 +131,7 @@
   function renderToday() {
     const dayEvents = filtered.filter(e => isDated(e) && e.date === today);
     const soon = deadlines(filtered, 7);
-    $('today-label').textContent = today.replaceAll('-', '.') + ' 今日情報中心';
+    $('today-label').textContent = today.replaceAll('-', '.') + '（' + C.weekday(today) + '） 今日情報中心';
     const stats = [
       ['今日事件', dayEvents.length, '含待複核紀錄，詳見狀態', '◈'],
       ['7 天內報名截止', soon.length, '有官方來源 · 含今日', '◷'],
@@ -155,7 +157,7 @@
       const button = node('button', undefined, 'day' + (cell.inMonth ? '' : ' outside') + (cell.date === today ? ' today' : ''));
       button.type = 'button'; button.dataset.date = cell.date;
       button.setAttribute('aria-pressed', String(cell.date === selectedDate));
-      button.setAttribute('aria-label', cell.date + '，' + list.length + ' 筆事件' + (cell.date === today ? '，今日' : ''));
+      button.setAttribute('aria-label', C.withWeekday(cell.date) + '，' + list.length + ' 筆事件' + (cell.date === today ? '，今日' : ''));
       button.append(node('span', String(Number(cell.date.slice(8))), 'day-number'));
       const holidays=holidaysOn(cell.date);
       if(holidays.length){
@@ -174,12 +176,12 @@
           label.title=e.title;labels.append(label);
         });
         button.append(labels);
-        button.setAttribute('aria-label',cell.date+'，'+list.length+' 筆事件：'+list.map(e=>e.title).join('；'));
+        button.setAttribute('aria-label',C.withWeekday(cell.date)+'，'+list.length+' 筆事件：'+list.map(e=>e.title).join('；'));
       }
       if(holidays.length)button.setAttribute('aria-label',button.getAttribute('aria-label')+'；節日：'+holidays.map(h=>h.name).join('、'));
       return button;
     }));
-    $('selected-date').textContent = selectedDate.replaceAll('-', ' / ');
+    $('selected-date').textContent = selectedDate.replaceAll('-', ' / ') + '（' + C.weekday(selectedDate) + '）';
     renderCards($('day-events'), map.get(selectedDate) || [], {empty: '這一天沒有符合篩選的情報。沒有資料不代表沒有活動。'});
     const dayHolidays=holidaysOn(selectedDate);
     if(dayHolidays.length)$('day-events').prepend(node('div','✦ '+dayHolidays.map(h=>h.name).join('／')+'。'+dailyData.holidayScope,'calendar-holiday-detail'));
@@ -194,7 +196,7 @@
     const target = $('timeline-events'); target.replaceChildren();
     items.forEach(([date, list]) => {
       const group = node('section', undefined, 'timeline-group');
-      const heading = node('h3', date + (date === today ? ' · 今日' : ''));
+      const heading = node('h3', C.withWeekday(date) + (date === today ? ' · 今日' : ''));
       const cards = node('div'); renderCards(cards, list); group.append(heading, cards); target.append(group);
     });
     const more = groups.size > timelineLimit;
