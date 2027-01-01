@@ -107,7 +107,7 @@
       meta.append(badge);
       card.append(meta, node('h3', options.compact ? e.title.split('｜')[0] : e.title), node('p', e.dateText, 'event-date'));
       if (e.details && !options.compact) card.append(node('p', e.details));
-      if (verified) card.append(node('p', e.publisher + ' · 查核 ' + e.verifiedAt, 'verification-note'));
+      if (e.verifiedAt) card.append(node('p', e.publisher + ' · 查核 ' + e.verifiedAt, 'verification-note'));
       if (C.isFormal(e) && options.countdown !== false) {
         card.append(node('strong', C.countdown(e, today), 'countdown'));
       } else if (isDated(e) && !C.isFormal(e)) {
@@ -115,7 +115,7 @@
       }
       const actions = node('div', undefined, 'event-actions');
       if (e.url) {
-        const link = node('a', verified ? '官方公告 ↗' : '官方來源 ↗');
+        const link = node('a', e.verifiedAt ? '官方公告 ↗' : '官方來源 ↗');
         link.href = e.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
         actions.append(link);
       } else actions.append(node('span', '官方來源待補', 'muted'));

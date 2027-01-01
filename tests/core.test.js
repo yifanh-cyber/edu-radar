@@ -34,7 +34,8 @@ test('countdowns never elevate unverified, undated or sourceless records', () =>
   assert.equal(C.countdown(formal, '2026-12-31'),'還有 11 天');
   assert.equal(C.countdown(formal, '2027-01-11'),'今日');
   assert.equal(C.countdown(formal, '2027-01-12'),'開始日已過');
-  for (const patch of [{official:'0'}, {status:'日期待複核'}, {dateValid:'0'}, {url:''}, {url:'javascript:alert(1)'}, {date:'2027-02-30'}]) {
+  for (const patch of [{official:'0'}, {status:'日期待複核'}, {dateValid:'0'}, {url:''}, {url:'javascript:alert(1)'}, {date:'2027-02-30'},
+                       {status:'已截止',date:'',dateValid:'0'}, {status:'尚未公告',date:'',dateValid:'0'}, {status:'簡章草案',date:'',dateValid:'0'}]) {
     assert.equal(C.isFormal({...formal,...patch}),false);
     assert.equal(C.countdown({...formal,...patch},'2026-12-31'),'');
   }

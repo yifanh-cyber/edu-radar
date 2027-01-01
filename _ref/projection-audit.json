@@ -1,6 +1,6 @@
 {
   "version": "1.7.6",
-  "verified_records": 43,
+  "verified_records": 47,
   "audit": [
     {
       "record_id": "radar-0001",
@@ -3436,7 +3436,7 @@
     },
     {
       "record_id": "radar-0671",
-      "verified_source": null,
+      "verified_source": "tpeGifted116",
       "suppressed_urls": []
     },
     {
@@ -3446,7 +3446,7 @@
     },
     {
       "record_id": "radar-0673",
-      "verified_source": null,
+      "verified_source": "ntpcGifted116",
       "suppressed_urls": []
     },
     {
@@ -3461,7 +3461,7 @@
     },
     {
       "record_id": "radar-0676",
-      "verified_source": null,
+      "verified_source": "hcGifted116",
       "suppressed_urls": []
     },
     {
@@ -3471,7 +3471,7 @@
     },
     {
       "record_id": "radar-0678",
-      "verified_source": null,
+      "verified_source": "hccGifted116",
       "suppressed_urls": []
     },
     {

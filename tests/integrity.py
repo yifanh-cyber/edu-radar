@@ -24,7 +24,12 @@ for i,(old,new) in enumerate(zip(base.data,p.data),1):
  for field in ['data-name','data-city','data-category']:assert old[field]==new[field]
  patch=verification['records'].get(key)
  if patch:
-  assert new['data-date']==patch['date'] and new['data-status']=='官方已查證'
+  if patch.get('state'):
+   assert new['data-status']==patch['state']==new['data-state'],key
+   # A progress state reports where the announcement stands, never a date: it must stay out of every countdown.
+   assert new['data-date']=='' and new['data-date-valid']=='0',key+' progress state must not publish a date'
+  else:
+   assert new['data-date']==patch['date'] and new['data-status']=='官方已查證'
   assert new['data-verified-at']==verification['checkedAt']
   assert verification['sources'][patch['source']]['url'].replace('&','&amp;') in b[i-1]
  else:assert old['data-date']==new['data-date'],key+' date changed without official evidence'

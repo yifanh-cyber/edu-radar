@@ -17,7 +17,8 @@
     "www.ets.org": "ETS 考試機構",
     "ielts.org": "IELTS 官方考試入口",
     "www.gept.org.tw": "全民英檢考試入口",
-    "www.putai.org": "普台學校官方公告"
+    "www.putai.org": "普台學校官方公告",
+    "www.gov.taipei": "臺北市政府官方網站（市府自有網域，非 .gov.tw）"
   },
   "commercialExceptions": [],
   "blockedAggregationHosts": ["study365.com.tw", "blog.ehanlin.com.tw", "juging.com.tw", "www.royalblue-education.com", "www.tkbgo.com.tw", "sunway-multi-education-tw.huangdechin.chatgpt.site"]

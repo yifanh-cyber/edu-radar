@@ -51,10 +51,20 @@ SHA-256：`dad6562aa13a4f659f106fbc1d6756c9933eb62d4d9f24addc815a3ef5c30fa9`
 
 ## 驗證
 
-`tests/integrity.py` 比較710筆穩定身分、分類、原始備份雜湊及34筆明確官方覆蓋，不要求修訂後article與原始字串相同；`tests/core.test.js` 驗證跨臺灣午夜、閏年、非法日期、未確認日期排除、截止與考試辨識。機器可讀報告為 `data-integrity.json`。
+`tests/integrity.py` 比較710筆穩定身分、分類、原始備份雜湊及47筆明確官方覆蓋，不要求修訂後article與原始字串相同；`tests/core.test.js` 驗證跨臺灣午夜、閏年、非法日期、未確認日期排除、截止與考試辨識。機器可讀報告為 `data-integrity.json`。
 
 ## 目前覆蓋層
 
-src/verified-dates.json保存6組官方來源與34筆核對，src/source-policy.json保存前台連結規則，projection-audit.json逐筆保留來源修訂／抑制連結紀錄。目前505筆有效日期、205筆無確切日期；以上前段504/206為原版基準統計。
+src/verified-dates.json保存11組官方來源與47筆核對，src/source-policy.json保存前台連結規則，projection-audit.json逐筆保留來源修訂／抑制連結紀錄。目前505筆有效日期、205筆無確切日期；以上前段504/206為原版基準統計。
+
+## 進度狀態（state）
+
+`src/verified-dates.json` 的每一筆修訂只能二擇一：帶 `date`（必要時加 `endDate`）的確定日期，或帶 `state` 的進度標記，兩者不可並存，由 `projection.py` 以 assert 強制。
+
+`state` 只有三個值，對應前台顯示文字：`已截止`→「報名／受理已截止」、`尚未公告`→「年度簡章尚未公告」、`簡章草案`→「簡章草案，日期未定案」。
+
+進度標記**刻意不帶任何日期**：輸出的 `data-date` 為空、`data-date-valid="0"`，因此必然無法通過 `RadarCore.isFormal`，不會進入倒數、月曆、時間軸日期分組或截止清單，只會出現在時間軸的「無確切日期」區與全部情報。實際日期（例如已截止的報名日）寫在 `note` 的文字裡並附官方原文引用，由人閱讀，不由程式計算。
+
+`data-status` 與新增的 `data-state` 同時寫入該狀態值；`data-official="1"`、`data-verified-at` 與 `data-publisher` 照常寫入，前台因此仍顯示「單位 · 查核日」與「官方公告 ↗」。`tests/integrity.py` 會強制進度標記不得輸出日期，`tests/core.test.js` 會強制三個狀態值都無法成為正式倒數。
 
 每日信念及節日分別存在src/daily.json；30份作品的觀點對照在src/inspiration-sources.json，不增加710筆活動。詳見DAILY_CONTENT.md。
