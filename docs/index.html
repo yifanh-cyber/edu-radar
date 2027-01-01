@@ -894,7 +894,11 @@
     search: node.textContent.toLocaleLowerCase('zh-TW')
   }));
   // Weekdays are added at runtime so the built HTML keeps the baseline display text untouched.
-  events.forEach(e => { const line = e.node.querySelector('.date'); if (line) line.textContent = C.withWeekday(e.dateText); });
+  events.forEach(e => {
+    const line = e.node.querySelector('.date');
+    if (line) line.textContent = C.withWeekday(e.dateText);
+    e.node.querySelectorAll('p:not(.quality):not(.count)').forEach(p => { p.textContent = C.withWeekday(p.textContent); });
+  });
   const byId = new Map(events.map(e => [e.id, e]));
   saved = new Set([...saved].filter(id => byId.has(id)));
   let filtered = events;
@@ -975,7 +979,7 @@
       const badge = node('span', verified ? '✓ 官方已查證' : C.isFormal(e) ? '官方來源 · 沿用' : e.status, 'badge' + (C.isFormal(e) ? '' : ' pending'));
       meta.append(badge);
       card.append(meta, node('h3', options.compact ? e.title.split('｜')[0] : e.title), node('p', C.withWeekday(e.dateText), 'event-date'));
-      if (e.details && !options.compact) card.append(node('p', e.details));
+      if (e.details && !options.compact) card.append(node('p', C.withWeekday(e.details)));
       if (e.verifiedAt) card.append(node('p', e.publisher + ' · 查核 ' + e.verifiedAt, 'verification-note'));
       if (C.isFormal(e) && options.countdown !== false) {
         card.append(node('strong', C.countdown(e, today), 'countdown'));
