@@ -42,7 +42,7 @@
   }
   function isExam(event) {
     const action = event.title.split('｜').slice(1).join('｜');
-    return /正式測驗|正式考試|測驗日期|初選$|複選$|決選$|初賽$|決賽$|初試$|複試$|筆試$|測驗$|考試$/.test(action) && !/報名|成績|公布|公告|結果|准考|繳|上傳/.test(action);
+    return /正式測驗|正式考試|測驗日期|初選$|複選$|決選$|初賽$|決賽$|初試$|複試$|筆試$|測驗$|考試$|甄選$|檢測$/.test(action) && !/報名|成績|公布|公告|結果|准考|繳|上傳/.test(action);
   }
   function countdown(event, today) {
     if (!isFormal(event)) return '';
