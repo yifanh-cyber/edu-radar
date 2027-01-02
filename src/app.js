@@ -6,10 +6,10 @@
   const dailyData=JSON.parse($('daily-data').textContent);
   let dailyRenderedDate='';
   const filterState = {category:'全部', city:'全部', period:'全部'};
-  let deadlineWindow = 30, timelineOrder = 'asc';
+  let deadlineWindow = 30, libraryOrder = 'category';
   let today = C.taipeiDate();
   let month = Number(today.slice(5, 7)) - 1, year = Number(today.slice(0, 4));
-  let selectedDate = today, timelineLimit = 15;
+  let selectedDate = today, timelineLimit = 15, examLimit = 6;
   let saved = new Set();
   try {
     const value = JSON.parse(localStorage.getItem('edu-radar-follow-v1') || '[]');
@@ -36,12 +36,12 @@
   saved = new Set([...saved].filter(id => byId.has(id)));
   let filtered = events;
   const metadata = {
-    today: ['今日情報', '今天，掌握下一步。', 'STAY INFORMED. STAY AHEAD.', '升學、競賽與檢定的重要時刻，在這裡一起追蹤。'],
+    today: ['今日情報', '今天，掌握下一步。', 'STAY INFORMED. STAY AHEAD.', '今天的關鍵時刻、報名截止與考試倒數，一次掌握。'],
     calendar: ['互動月曆', '把重要日期，排進生活。', 'YOUR MONTH, IN FOCUS.', '點選日期查看情報，讓每個機會都有清楚的位置。'],
-    timeline: ['情報時間軸', '下一個機會，正在靠近。', 'FOLLOW THE TIMELINE.', '以事件開始日排序，串起升學與學習的重要節點。'],
-    reminders: ['截止與倒數', '重要的期限，提早掌握。', 'MAKE EVERY DEADLINE COUNT.', '報名截止、考試倒數與個人追蹤，一次整理。'],
-    library: ['全部情報', '你的教育情報資料庫。', 'EXPLORE THE COMPLETE RADAR.', '710 筆情報完整追溯，直接點選分類與縣市，掌握官方消息。']
+    library: ['全部情報', '你的教育情報資料庫。', 'EXPLORE THE COMPLETE RADAR.', '710 筆情報完整追溯，可依分類或依日期排列，掌握官方消息。']
   };
+  // Legacy bookmarks from the five-view layout still resolve to the merged views.
+  const viewAliases = {timeline: 'library', reminders: 'today'};
   function node(tag, text, className) {
     const el = document.createElement(tag);
     if (text !== undefined) el.textContent = text;
@@ -147,8 +147,21 @@
       return stat;
     }));
     renderCards($('today-events'), dayEvents, {empty: '今天沒有符合篩選的事件。可到月曆查看其他日期。'});
-    renderCards($('soon-deadlines'), soon.slice(0, 4), {empty: '未來 7 天沒有符合條件的報名截止。其他期限可至「截止與倒數」查看。'});
-    renderCards($('exam-preview'), exams(filtered).filter(e=>!major(e)).slice(0, 3), {empty: '目前沒有符合篩選的其他檢定或競賽考試。'});
+    renderDeadlines();
+    renderExams();
+    renderCards($('pending-exams'), sorted(filtered.filter(e => major(e) && future(e) && C.isExam(e) && !C.isFormal(e))), {countdown: false, empty: '沒有符合篩選的待複核升學考試。'});
+    renderSaved();
+  }
+  function renderExams() {
+    const list = exams(filtered).filter(e => !major(e));
+    renderCards($('exam-events'), list.slice(0, examLimit), {empty: '目前沒有符合篩選的其他檢定或競賽考試。'});
+    $('more-exams').hidden = list.length <= examLimit;
+  }
+  function renderDeadlines() {
+    renderCards($('deadline-events'), deadlines(filtered, deadlineWindow), {empty: '這個範圍沒有符合條件的報名截止。請調整天數或篩選。'});
+  }
+  function renderSaved() {
+    renderCards($('saved-events'), sorted(filtered.filter(e => saved.has(e.id))), {empty: saved.size ? '目前篩選中沒有已追蹤情報。可清除篩選查看全部追蹤。' : '還沒有追蹤情報。點選情報卡片上的「＋ 追蹤」即可加入。'});
   }
   function renderCalendar(focusDate) {
     $('month-title').textContent = year + ' 年 ' + (month + 1) + ' 月';
@@ -189,9 +202,16 @@
     if(dayHolidays.length)$('day-events').prepend(node('div','✦ '+dayHolidays.map(h=>h.name).join('／')+'。'+dailyData.holidayScope,'calendar-holiday-detail'));
     if (focusDate) $('calendar-grid').querySelector('[data-date="' + focusDate + '"]')?.focus();
   }
+  function renderLibrary() {
+    const byDate = libraryOrder !== 'category';
+    $('rows').hidden = byDate;
+    $('timeline-events').hidden = !byDate;
+    $('empty').hidden = byDate || filtered.length > 0;
+    if (byDate) renderTimeline(); else $('more-timeline').hidden = true;
+  }
   function renderTimeline() {
     const dated = sorted(filtered.filter(isDated));
-    if (timelineOrder === 'desc') dated.reverse();
+    if (libraryOrder === 'desc') dated.reverse();
     const groups = new Map();
     dated.forEach(e => { if (!groups.has(e.date)) groups.set(e.date, []); groups.get(e.date).push(e); });
     const items = [...groups].slice(0, timelineLimit);
@@ -213,14 +233,9 @@
     }
     if (!target.children.length) empty(target, '目前沒有符合篩選的情報。');
   }
-  function renderReminders() {
-    renderCards($('deadline-events'), deadlines(filtered, deadlineWindow), {empty: '這個範圍沒有符合條件的報名截止。請調整天數或篩選。'});
-    renderCards($('exam-events'), exams(filtered), {empty: '目前沒有符合篩選且沿用官方標記的未來考試。'});
-    renderCards($('pending-exams'), sorted(filtered.filter(e => major(e) && future(e) && C.isExam(e) && !C.isFormal(e))), {countdown: false, empty: '沒有符合篩選的待複核升學考試。'});
-    renderCards($('saved-events'), sorted(filtered.filter(e => saved.has(e.id))), {empty: saved.size ? '目前篩選中沒有已追蹤情報。可清除篩選查看全部追蹤。' : '還沒有追蹤情報。點選情報卡片上的「＋ 追蹤」即可加入。'});
-  }
   function currentView() {
     const key = location.hash.slice(1);
+    if (Object.hasOwn(viewAliases, key)) return viewAliases[key];
     return Object.hasOwn(metadata, key) ? key : 'today';
   }
   function renderActive() {
@@ -239,8 +254,7 @@
     $('page-kicker').textContent = kicker; $('page-description').textContent = description;
     if (key === 'today') renderToday();
     if (key === 'calendar') renderCalendar();
-    if (key === 'timeline') renderTimeline();
-    if (key === 'reminders') renderReminders();
+    if (key === 'library') renderLibrary();
   }
   function update() {
     const query = $('q').value.trim().toLocaleLowerCase('zh-TW');
@@ -258,12 +272,12 @@
     });
     $('resultcount').textContent = '顯示 ' + filtered.length + ' / ' + events.length + ' 筆';
     $('empty').hidden = filtered.length > 0;
-    timelineLimit = 15; renderActive();
+    timelineLimit = 15; examLimit = 6; renderActive();
   }
   function syncTiles() {
     all('[data-filter-key]').forEach(b=>b.setAttribute('aria-pressed',String(filterState[b.dataset.filterKey]===b.dataset.value)));
     all('[data-window]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.window)===deadlineWindow)));
-    all('[data-order]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.order===timelineOrder)));
+    all('[data-order]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.order===libraryOrder)));
   }
   $('q').addEventListener('input',update);
   $('filters').addEventListener('click',event=>{
@@ -294,9 +308,10 @@
     const date = new Date(button.dataset.date + 'T00:00:00Z'); date.setUTCDate(date.getUTCDate() + delta);
     selectedDate = date.toISOString().slice(0,10); year = date.getUTCFullYear(); month = date.getUTCMonth(); renderCalendar(selectedDate);
   });
-  $('deadline-window').addEventListener('click',event=>{const b=event.target.closest('[data-window]');if(b){deadlineWindow=Number(b.dataset.window);syncTiles();renderReminders();}});
-  $('timeline-order').addEventListener('click',event=>{const b=event.target.closest('[data-order]');if(b){timelineOrder=b.dataset.order;timelineLimit=15;syncTiles();renderTimeline();}});
+  $('deadline-window').addEventListener('click',event=>{const b=event.target.closest('[data-window]');if(b){deadlineWindow=Number(b.dataset.window);syncTiles();renderDeadlines();}});
+  $('library-order').addEventListener('click',event=>{const b=event.target.closest('[data-order]');if(b){libraryOrder=b.dataset.order;timelineLimit=15;syncTiles();renderLibrary();}});
   $('more-timeline').addEventListener('click', () => { timelineLimit += 15; renderTimeline(); });
+  $('more-exams').addEventListener('click', () => { examLimit += 12; renderExams(); });
   document.addEventListener('click', event => {
     const button = event.target.closest('[data-follow]'); if (!button) return;
     const id = button.dataset.follow;
@@ -308,7 +323,7 @@
       b.textContent = saved.has(id) ? '✓ 已追蹤' : '＋ 追蹤'; b.setAttribute('aria-pressed', String(saved.has(id)));
       const e = byId.get(id); b.setAttribute('aria-label', (saved.has(id) ? '取消追蹤 ' : '追蹤 ') + e.title + ' ' + e.dateText);
     });
-    if (currentView() === 'reminders') renderCards($('saved-events'), sorted(filtered.filter(e => saved.has(e.id))), {empty: '目前沒有符合篩選的已追蹤情報。'});
+    if (currentView() === 'today') renderSaved();
   });
   window.addEventListener('hashchange', () => { renderActive(); window.scrollTo({top:0}); });
   function tick() {
