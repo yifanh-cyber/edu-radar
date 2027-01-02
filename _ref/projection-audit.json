@@ -1,6 +1,6 @@
 {
   "version": "1.7.6",
-  "verified_records": 75,
+  "verified_records": 77,
   "audit": [
     {
       "record_id": "radar-0001",
@@ -3564,7 +3564,7 @@
     },
     {
       "record_id": "radar-0701",
-      "verified_source": null,
+      "verified_source": "hlGiftedJs116",
       "suppressed_urls": []
     },
     {
@@ -3594,7 +3594,7 @@
     },
     {
       "record_id": "radar-0707",
-      "verified_source": null,
+      "verified_source": "kmGiftedJs116",
       "suppressed_urls": []
     },
     {

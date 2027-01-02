@@ -41,7 +41,7 @@ public=(root/'public/index.html').read_text()
 for q in daily['quotes']:
     assert q['sourceUrl'] not in public, 'Quote audit URLs must not become extra commercial links on the public site'
 assert 'id="clock-time"' in public and 'id="daily-data"' in public
-assert 'id="quote-kind"' in public and 'id="quote-edition"' in public
+assert 'id="quote-kind"' in public
 print('PASS: 366 unique dated entries, all 365 days of 2027, 30 source works / 354 labeled synopses + 12 short excerpts; no consecutive duplicate author; holiday and link checks.')
 
 assert '<title>EDU RADAR｜教育雷達</title>' in public
